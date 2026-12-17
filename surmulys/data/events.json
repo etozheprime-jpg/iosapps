@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:10:30.324Z",
+ "generatedAt": "2026-12-17T00:02:05.768Z",
  "city": "Vilnius",
  "sources": [
   {
@@ -10,7 +10,7 @@
   {
    "source": "AllEvents",
    "ok": true,
-   "count": 155
+   "count": 150
   },
   {
    "source": "Bilietai",
@@ -20,12 +20,12 @@
   {
    "source": "Bilietai",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "source": "Bilietai",
    "ok": true,
-   "count": 41
+   "count": 40
   },
   {
    "source": "Bilietai",
@@ -50,7 +50,7 @@
   {
    "source": "Vilnius Events",
    "ok": true,
-   "count": 100
+   "count": 95
   }
  ],
  "events": [
@@ -199,19 +199,6 @@
    "category": "expo"
   },
   {
-   "id": "013e934126",
-   "title": "Guided prison tour in English",
-   "start": "2026-12-16T15:30:00.000Z",
-   "end": "2026-12-16T17:30:00.000Z",
-   "venue": "Lukiškių kalėjimas 2.0",
-   "address": "Lukiškių skg. 6, Vilnius",
-   "description": "Guided prison toursIt has never been so easy to escape to a prison.A historical Lukiškės prison complex used for imprisoning people for 115 years is finally welcoming you to explore life behind bars.Through the years this place was used by different regimes to lock up undesirable",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/UHB2CDE2IA/guided-prison-tour-in-english",
-   "source": "Bilietai",
-   "category": "concert"
-  },
-  {
    "id": "cf5e500600",
    "title": "Filosofijos klubas. Krikščionybė kaip pasaulėžiūra: kodėl pasaulį suprantame skirtingai?",
    "start": "2026-12-16T17:30:00+02:00",
@@ -223,45 +210,6 @@
    "price": "0 €",
    "source": "Vilnius Events",
    "category": "night"
-  },
-  {
-   "id": "8f23fea1a2",
-   "title": "TANGO INSTINKTAS I Vilniaus tango teatras",
-   "start": "2026-12-16T16:30:00.000Z",
-   "end": "2026-12-16T18:00:00.000Z",
-   "venue": "La Casa Del Tango, Gedimino pr. 64",
-   "address": "Gedimino pr. 64, Vilnius",
-   "description": "Tango instinktas - kas tai? Tai yra kūno intelektas. Tai yra tai, kas lieka, kai nuimi visa kita. Jis gimsta iš rizikos, jautrumo, pasitikėjimo, tai bendravimas, kuris vyksta giliau nei kalba. Bet yra dar vienas sluoksnis — svarbiausias. Tango instinktas turi erotinį pradą. Tai n",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/CSZHNR4WHI/tango-instinktas-i-vilniaus-tango-teatras",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
-   "id": "bf938cda3e",
-   "title": "Monospektaklis ''Beveik laimingas''",
-   "start": "2026-12-16T16:30:00.000Z",
-   "end": "2026-12-16T17:30:00.000Z",
-   "venue": "MENŲ SPAUSTUVĖ",
-   "address": "Šiltadaržio g. 6, Vilnius",
-   "description": "„Beveik laimingas“ – Spektaklis 11-12 kl. mokiniams, apie Jurgį Kunčiną, jo romaną „Tūla“ ir kitas su šio kūrėjo biografija susijusę nutikimai. Meninei interpretacija pasirinktas performatyvios paskaitos formatas. Pasirodymas prasideda „paskaita“ pristatant dokumentines detales a",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/D22DZSJ2UA/monospektaklis-beveik-laimingas",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
-   "id": "53da9158f9",
-   "title": "FILOKTETAS. Rež. Cezaris Graužinis",
-   "start": "2026-12-16T16:30:00.000Z",
-   "end": "2026-12-16T18:10:00.000Z",
-   "venue": "Valstybinis jaunimo teatras",
-   "address": "Arklių g. 5, Vilnius",
-   "description": "Režisierius: Cezaris GraužinisScenografijos ir kostiumų dailininkas: Vytautas NarbutasKompozitorius: Martynas BialobžeskisChoreografas: Edgen LameŠviesų dailininkas: Alekos YannarosRežisieriaus asistentas: Tauras ČižasVaidina: Cezaris Graužinis, Gediminas Storpirštis, Žygimantas ",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/XJ62RVBFCY/filoktetas-rez-cezaris-grauzinis",
-   "source": "Bilietai",
-   "category": "theatre"
   },
   {
    "id": "ff43e2c73a",
@@ -277,19 +225,6 @@
    "category": "theatre"
   },
   {
-   "id": "3cbdf5e888",
-   "title": "Ekskursija po Sapiegų rūmų parodas su kuratoriais",
-   "start": "2026-12-16T18:30:00+02:00",
-   "venue": "Sapiegų rūmai",
-   "address": "L. Sapiegos g. 13, Vilnius, Lietuva",
-   "description": "Trukmė: 90 min. (1,5 val.) Kviečiame į išskirtinę ekskursiją po dvi Sapiegų rūmų parodas – grupinę parodą „Namų ruoša pavojingais laikais“ ir Nikhilo Vettukattilo personalinę parodą „Metai“. Ekskursiją ves kuratoriai Inesa Brašiškė, Edgaras Gerasimovičius ir Povilas Gumbis. Parod",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/10/Kuratorine-vilniusevents.jpg",
-   "url": "https://sapiegurumai.lt/",
-   "price": "5 €",
-   "source": "Vilnius Events",
-   "category": "expo"
-  },
-  {
    "id": "cd056d63aa",
    "title": "Meduolinių besmegenių gamyba",
    "start": "2026-12-16T18:30:00+02:00",
@@ -303,17 +238,17 @@
    "category": "talk"
   },
   {
-   "id": "2e989fca2c",
-   "title": "Beveik laimingas",
+   "id": "3cbdf5e888",
+   "title": "Ekskursija po Sapiegų rūmų parodas su kuratoriais",
    "start": "2026-12-16T18:30:00+02:00",
-   "venue": "Menų spaustuvė",
-   "address": "Šiltadaržio g. 6 , Vilnius, Lietuva",
-   "description": "„Beveik laimingas“ – Spektaklis 11-12 kl. mokiniams, apie Jurgį Kunčiną, jo romaną „Tūla“ ir kitas su šio kūrėjo biografija susijusę nutikimai. Meninei interpretacija pasirinktas performatyvios paskaitos formatas. Pasirodymas prasideda „paskaita“ pristatant dokumentines detales a",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/5d5c0fab-b33c-4dcf-8160-9af7900d7f27.png",
-   "url": "https://noshoes.lt/product/spektaklis-beveik-laimingas/",
-   "price": "15 €",
+   "venue": "Sapiegų rūmai",
+   "address": "L. Sapiegos g. 13, Vilnius, Lietuva",
+   "description": "Trukmė: 90 min. (1,5 val.) Kviečiame į išskirtinę ekskursiją po dvi Sapiegų rūmų parodas – grupinę parodą „Namų ruoša pavojingais laikais“ ir Nikhilo Vettukattilo personalinę parodą „Metai“. Ekskursiją ves kuratoriai Inesa Brašiškė, Edgaras Gerasimovičius ir Povilas Gumbis. Parod",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/10/Kuratorine-vilniusevents.jpg",
+   "url": "https://sapiegurumai.lt/",
+   "price": "5 €",
    "source": "Vilnius Events",
-   "category": "theatre"
+   "category": "expo"
   },
   {
    "id": "e43199f294",
@@ -329,10 +264,23 @@
    "category": "theatre"
   },
   {
+   "id": "2e989fca2c",
+   "title": "Beveik laimingas",
+   "start": "2026-12-16T18:30:00+02:00",
+   "venue": "Menų spaustuvė",
+   "address": "Šiltadaržio g. 6 , Vilnius, Lietuva",
+   "description": "„Beveik laimingas“ – Spektaklis 11-12 kl. mokiniams, apie Jurgį Kunčiną, jo romaną „Tūla“ ir kitas su šio kūrėjo biografija susijusę nutikimai. Meninei interpretacija pasirinktas performatyvios paskaitos formatas. Pasirodymas prasideda „paskaita“ pristatant dokumentines detales a",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/5d5c0fab-b33c-4dcf-8160-9af7900d7f27.png",
+   "url": "https://noshoes.lt/product/spektaklis-beveik-laimingas/",
+   "price": "15 €",
+   "source": "Vilnius Events",
+   "category": "theatre"
+  },
+  {
    "id": "834a2dad0e",
    "title": "IŠGYVENA TIK... | Šventinė kino klasikos programa",
    "start": "2026-12-16T17:00:00.000Z",
-   "end": "2026-12-22T16:30:00.000Z",
+   "end": "2026-12-19T00:00:00+02:00",
    "venue": "SKALVIJA",
    "address": "A. Goštauto 2,Vilnius, Lithuania, Vilnius, VL",
    "description": "Kas išlieka, kai viskas keičiasi? Ar yra dalykų, atsparių laikui ir aplinkybėms? Vertybių, padedančių nepasimesti nuolat kintančiame pasaulyje? Galbūt tai meilė, menas, smalsumas, jautrumas ar neabejingumas? Atvirą šventinės kino klasikos programos pavadinimą „Išgyvena tik…“ kvie",
@@ -340,95 +288,6 @@
    "url": "https://allevents.in/vilnius/i%C5%A0gyvena-tik-%C5%A0ventin%C4%97-kino-klasikos-programa/200031236685609",
    "source": "AllEvents",
    "category": "film"
-  },
-  {
-   "id": "1084a3b72a",
-   "title": "Oleg Surajev Metų Stand Up | KLAIPĖDA | Gruodžio 16",
-   "start": "2026-12-16T17:00:00.000Z",
-   "end": "2026-12-16T00:00:00+02:00",
-   "venue": "Konstitucijos pr. 12, Vilnius, Lithuania",
-   "address": "Konstitucijos prospektas 12, LT-09308 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Olego Šurajevo geriausia metų programa, Klaipėdoje, bare Rasãlas. Labiausiai patyręs komikas Lietuvoje. Programos trukmė – 55 minutės ir 2-jų apšildančių komikų pasirodymai. Durys: 18:30 Pradžia: 19:00 Best comedy in town. NO VIDEO, ONLY PHOTO N-16",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvNTAzODhlYTc4MTNiNTU1Y2FkZjZiMTdhOWFjYTk0YTU1OTM2NDM0YThiNDNjY2EzZDBhMmY0YWE2ZTc2NTZjNy1yaW1nLXcxMjAwLWgxMjAwLWRjMTgwODI4LWdtaXI_dj0xNzk2MDQ4NDU1.avif",
-   "url": "https://allevents.in/vilnius/oleg-surajev-met%C5%B3-stand-up-klaip%C4%96da-gruod%C5%BEio-16/200031175330057",
-   "source": "AllEvents",
-   "category": "theatre"
-  },
-  {
-   "id": "2c5058def5",
-   "title": "ANNA GENIUŠIENĖ (fortepijonas) • XXIII TARPTAUTINIS MENŲ FESTIVALIS „KALĖDINIAI VAKARAI“",
-   "start": "2026-12-16T17:00:00.000Z",
-   "venue": "Filharmonija",
-   "address": "Aušros Vartų g. 5,Vilnius, Lithuania, Vilnius, VL",
-   "description": "ANNA GENIUŠIENĖ (fortepijonas, Nyderlandai) Programa I d. Johannes Brahms: Balladen Op.10 No. 1 in D Minor: Andante No. 2 in D Major: Andante No. 3 in B Minor: Intermezzo: Allegro No. 4 in B Major: Andante con moto Béla Bartók: 4 Piano Pieces, Sz. 22: No. 4. Scherzo II d. Verdi-L",
-   "image": "https://cdn-az.allevents.in/events6/banners/42599159b0d1d564eb2b3c69c37efa055e244566c10d1322d97f934f90669f6a-rimg-w1200-h675-dc080808-gmir?v=1789967673",
-   "url": "https://allevents.in/vilnius/anna-geniu%C5%A0ien%C4%96-fortepijonas-%E2%80%A2-xxiii-tarptautinis-men%C5%B2-festivalis-%E2%80%9Ekal%C4%96diniai-vakarai/200030720735034",
-   "source": "AllEvents",
-   "category": "expo"
-  },
-  {
-   "id": "975a060ecd",
-   "title": "Architektūros protų mūšis: Tamsa | Architektūros fondo kalėdos",
-   "start": "2026-12-16T17:00:00.000Z",
-   "venue": "Vitebsko g. 23, 03107 Vilnius, Lithuania",
-   "address": "Vitebsko gatvė 23, LT-11350 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Kai už lango tamsiausi metų vakarai, pats metas juos praskaidrinti. Gruodžio 16 d. Architektūros fondas kviečia architektus ir architektūros entuziastus kartu pasitikti žiemos šventes ir išbandyti savo žinias protmūšyje! Šio vakaro tema – Tamsa. Kokie klausimai už jos slepiasi ir",
-   "image": "https://cdn-az.allevents.in/events9/banners/aaa5033c13edea4da9992cb7bb7be03ba462c3e2691de955921666410fdc61c7-rimg-w1200-h628-dc181818-gmir?v=1796698129",
-   "url": "https://allevents.in/vilnius/architekt%C5%ABros-prot%C5%B3-m%C5%AB%C5%A1is-tamsa-architekt%C5%ABros-fondo-kal%C4%97dos/200031241550750",
-   "source": "AllEvents",
-   "category": "other"
-  },
-  {
-   "id": "5c189f604f",
-   "title": "Džiazo Kalėdos | VU Jazz Voices",
-   "start": "2026-12-16T17:00:00.000Z",
-   "venue": "VU Matematikos ir informatikos fakultetas",
-   "address": "Šaltinių gatvė 1a, LT-03218 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Šventės neįsivaizduojamos be muzikos, o muzika - be šiek tiek improvizacijos! VU Jazz Voices kviečia į jaukų muzikinį vakarą, kuriame susipins džiazo skambesys, šventinė nostalgija ir netikėtos muzikinės spalvos ✨ Kolektyvas „VU Jazz Voices“ jau 6-tą sezoną buria talentingus, dži",
-   "image": "https://cdn-az.allevents.in/events6/banners/1df269f14bec430072868f469482a9f24a6fb843f74571441040bc6c2406b3b9-rimg-w1200-h675-dc080808-gmir?v=1795778954",
-   "url": "https://allevents.in/vilnius/d%C5%BEiazo-kal%C4%97dos-vu-jazz-voices/200031150790114",
-   "source": "AllEvents",
-   "category": "concert"
-  },
-  {
-   "id": "5fc5ad0bf8",
-   "title": "LVSO | EDGARAS MONTVIDAS IR LVSO: KALĖDŲ ŽVAIGŽDĖ",
-   "start": "2026-12-16T17:00:00.000Z",
-   "end": "2026-12-16T19:00:00.000Z",
-   "venue": "LVSO koncertų salė",
-   "address": "Vilniaus g. 6, Vilnius",
-   "description": "2026 m. gruodžio 16 d. 19 val.LVSO koncertų salė LVSO | EDGARAS MONTVIDAS IR LVSO: KALĖDŲ ŽVAIGŽDĖ R. Wagnerio, G. F. Händelio, A. Dvořáko, A. L. Webberio, Á. Piazzollos ir kitų kūriniai Edgaras Montvidas, tenorasBerniukų ir jaunuolių choras „Dagilėlis“ (meno vadovas ir dirigenta",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/AZQ5YK74OY/lvso-edgaras-montvidas-ir-lvso-kaledu-zvaigzde",
-   "price": "50 €",
-   "source": "Bilietai",
-   "category": "concert"
-  },
-  {
-   "id": "b94d0eea91",
-   "title": "KEISTUOLIAI | Apie nieką",
-   "start": "2026-12-16T17:00:00.000Z",
-   "end": "2026-12-16T19:15:00.000Z",
-   "venue": "Keistuolių teatras",
-   "address": "Laisvės pr. 60, Vilnius",
-   "description": "Ar kada nors pagalvojote, kaip gimsta spektaklis? Už uždarų durų tolimiausiuose teatro užkaboriuose tekstą it mantras kartojantys aktoriai, autoritetingas režisieriaus balsas, magiškai susidygsniuojantys kostiumai ir mąslus kompozitorius, kuriantis garso takelį? Nieko panašaus.Tr",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/NLSV6C6JXL/keistuoliai-apie-nieka",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
-   "id": "0c93d3d3d7",
-   "title": "Vilniuje unikalus spektaklis-fejerija ''Dieviškasis Mikelandželas''!",
-   "start": "2026-12-16T17:00:00.000Z",
-   "end": "2026-12-16T18:15:00.000Z",
-   "venue": "Muzikos magijos klubas",
-   "address": "Šv. Stepono g. 12, Vilnius",
-   "description": "Gruodžio 16 dieną Vilniuje, PASKUTINĮ KARTĄ bus rodoma įspūdinga teatro - operos fejerija „Dieviškasis Mikelandželas“!Muzikos gerbėjų, kurie buvo sužavėti neįtikėtina teatro - operos fejerija „Dieviškasis Mikelandželas“ prašymu, gruodžio 16 d., 19 val. Vilniuje, spektaklis bus ro",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/RHU4UMIAN4/vilniuje-unikalus-spektaklis-fejerija-dieviskasis-mikelandzelas",
-   "source": "Bilietai",
-   "category": "theatre"
   },
   {
    "id": "add1bb3413",
@@ -457,56 +316,42 @@
    "category": "other"
   },
   {
-   "id": "d132ad9ff3",
-   "title": "Pasivaikščiojimas naktį Lukiškėse lietuvių kalba",
-   "start": "2026-12-16T17:30:00.000Z",
-   "end": "2026-12-16T19:30:00.000Z",
-   "venue": "Lukiškių kalėjimas 2.0",
-   "address": "Lukiškių skg. 6, Vilnius",
-   "description": "Dar niekada pabėgti į kalėjimą nebuvo taip paprasta. Istorinis ir aukšta tvora apjuostas Lukiškių kalėjimo kompleksas kviečia pasivaikščioti. Lukiškių kalėjimas nėra atsakymas į visus klausimus. Bet kas nenorėtų jo aplankyti? Besidomintys buvusio kalėjimo kasdieniu kalinių gyveni",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/5GXIRPXA3Q/pasivaiksciojimas-nakti-lukiskese-lietuviu-kalba",
-   "source": "Bilietai",
-   "category": "kids"
-  },
-  {
-   "id": "5c1951bc75",
-   "title": "Teklė Kavtaradzė. SIRENŲ TYLA, rež. Laura KUTKAITĖ",
-   "start": "2026-12-16T17:30:00.000Z",
-   "end": "2026-12-16T19:15:00.000Z",
-   "venue": "Lietuvos nacionalinis dramos teatras",
-   "address": "Gedimino pr. 4, Vilnius",
-   "description": "Gruodžio 16 d. spektaklis SIRENŲ TYLA titruojamas į anglų kalbą. Titrai geriausiai matomi 6-10 eilėse. Režisierė — Laura KUTKAITĖDramaturgės — Teklė KAVTARADZE ir Laura Kutkaitė kartu su aktorėmisScenografė ir kostiumų dailininkė — Paulina TURAUSKAITĖKompozitorė — Agnė MATULEVIČI",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/L23UG4J5X3/tekle-kavtaradze-sirenu-tyla-rez-laura-kutkaite",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
-   "id": "c01d741b1c",
-   "title": "KOTRYNA JUODZEVIČIŪTĖ | A Very Jazzy Christmas",
-   "start": "2026-12-16T17:45:00.000Z",
-   "venue": "Downtown Piano Lab",
-   "address": "Konstitucijos pr. 7A, Vilnius, 09308 Vilniaus m. sav., Vilnius, VL",
-   "description": "A Very Jazzy Christmas | Kotryna Juodzevičiūtė ir Vytautas Straižys Kaip skamba Kalėdos, kai prie mikrofono – Kotryna Juodzevičiūtė, o prie fortepijono – Vytautas Straižys? Su svingu, šiltu soulo skambesiu ir laisve pažįstamą melodiją kaskart pagroti šiek tiek kitaip. Gruodžio 16",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy8xYWVlZDQyNjEwYTI3NTZhZjQxZmFiYmVmNDI1OTZmOWYyOTNlMzMyZjdmNWZhM2E5MTZiNjg3MDZlOGNkZTE3LXJpbWctdzk2MC1oNTQwLWRjMDgwODA4LWdtaXI_dj0xNzk2NTYyMzMw.avif",
-   "url": "https://allevents.in/vilnius/kotryna-juodzevi%C4%8Ci%C5%AAt%C4%96-a-very-jazzy-christmas/200031226104431",
-   "price": "24 €",
-   "source": "AllEvents",
+   "id": "6b238aed07",
+   "title": "LVSO | EDGARAS MONTVIDAS IR LVSO: KALĖDŲ ŽVAIGŽDĖ",
+   "start": "2026-12-16T19:00:00+02:00",
+   "venue": "LVSO koncertų salė",
+   "address": "Vilniaus g. 6, Vilnius, Lietuva",
+   "description": "EDGARAS MONTVIDAS, tenorasBERNIUKŲ IR JAUNUOLIŲ CHORAS „DAGILĖLIS“ (meno vadovas ir dirigentas Remigijus Adomaitis)LIETUVOS VALSTYBINIS SIMFONINIS ORKESTRASDirigentas GINTARAS RINKEVIČIUS KONCERTO PROGRAMAR. Wagnerio, G. F. Händelio, A. Dvořáko, A. L. Webberio, Á. Piazzollos ir k",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/08/714403695_1606287821053646_3209035604468080368_n.jpg",
+   "url": "https://www.lvso.lt/en/events/edgaras-montvidas-and-the-lvso-the-christmas-star",
+   "price": "50 €",
+   "source": "Vilnius Events",
    "category": "concert"
   },
   {
-   "id": "74c6d632ce",
-   "title": "Acoustic: Raudona Šviesa - Lukiškių kalėjimas 2.0",
-   "start": "2026-12-16T18:00:00.000Z",
-   "end": "2026-12-16T20:00:00.000Z",
-   "venue": "Lukiškių kalėjimas 2.0",
-   "address": "Lukiškių skg. 6, Vilnius",
-   "description": "Acoustic: Raudona Šviesa – Lukiškių kalėjimas 2.0„Acoustic“ – viena graži jaukių koncertų serija Lukiškių kalėjimo cerkvėje. Neretai šioje serijoje grupę pirmąkart išgirsi naujam amplua. Būtent taip ir bus su growlint mėgstančiais, didžiąją sceną išbandžiusiais, o dabar kviečianč",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/RLP3TJYX2P/acoustic-raudona-sviesa-lukiskiu-kalejimas-2-0",
+   "id": "ecd662f3a7",
+   "title": "KOTRYNA JUODZEVIČIŪTĖ | A Very Jazzy Christmas",
+   "start": "2026-12-16T19:45:00+02:00",
+   "venue": "Downtown Piano Lab (PC Europa)",
+   "address": "Konstitucijos 7A, Vilnius, Lietuva",
+   "description": "Kaip skamba Kalėdos, kai prie mikrofono – Kotryna Juodzevičiūtė, o prie fortepijono – Vytautas Straižys? Su svingu, šiltu soulo skambesiu ir laisve pažįstamą melodiją kaskart pagroti šiek tiek kitaip. Gruodžio 16-ąją Kotryna sugrįžta į „Downtown Piano Lab“ sceną su šventine progr",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/Kotyna12.16.png",
+   "url": "https://kakava.lt/renginys/kotryna-juodzeviciute-a-very-jazzy-christmas/13514/29303",
+   "price": "24 €",
+   "source": "Vilnius Events",
+   "category": "concert"
+  },
+  {
+   "id": "45bedb6ed3",
+   "title": "Acoustic: Raudona Šviesa – Lukiškių kalėjimas 2.0",
+   "start": "2026-12-16T20:00:00+02:00",
+   "venue": "Lukiškių kalėjimas",
+   "address": "Lukiškių skg. 6, Vilnius, Lietuva",
+   "description": "„Acoustic“ – viena graži jaukių koncertų serija Lukiškių kalėjimo cerkvėje. Neretai šioje serijoje grupę pirmąkart išgirsi naujam amplua. Būtent taip ir bus su growlint mėgstančiais, didžiąją sceną išbandžiusiais, o dabar kviečiančiais susitikti ramiau bei intymiau – „Raudona Švi",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/10/FB-Cover-scaled.png",
+   "url": "https://fb.me/e/7pgKlpEKn",
    "price": "19 €",
-   "source": "Bilietai",
+   "source": "Vilnius Events",
    "category": "expo"
   },
   {
@@ -536,6 +381,18 @@
    "category": "kids"
   },
   {
+   "id": "0c67373dac",
+   "title": "Atminimo lentelės Sofijai Kymantaitei-Čiurlionienei atidengimas",
+   "start": "2026-12-17T12:00:00+02:00",
+   "venue": "Vilnius",
+   "description": "Kviečiame į Sofijos Kymantaitės-Čiurlionienės atminimo lentelės atidengimo šventę, kuri vyks gruodžio 17 d. 12.00 val. Pamėnkalnio g. 2, Vilniuje. Atminimo lenta skirta vienai ryškiausių XX amžiaus Lietuvos kultūros, visuomenės ir mokslo asmenybių – rašytojai, dramaturgei, litera",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/925704206_1752425693555229_5503947958511611379_n.jpg",
+   "url": "https://fb.me/e/6Qk6Gvgkn",
+   "price": "0 €",
+   "source": "Vilnius Events",
+   "category": "other"
+  },
+  {
    "id": "3674fba7f6",
    "title": "Vox organi Cathedralis. Advento ir Šv. Kalėdų muzika 2026. EGLĖ RUDOKAITĖ",
    "start": "2026-12-17T12:00:00+02:00",
@@ -549,44 +406,6 @@
    "category": "concert"
   },
   {
-   "id": "0c67373dac",
-   "title": "Atminimo lentelės Sofijai Kymantaitei-Čiurlionienei atidengimas",
-   "start": "2026-12-17T12:00:00+02:00",
-   "venue": "Vilnius",
-   "description": "Kviečiame į Sofijos Kymantaitės-Čiurlionienės atminimo lentelės atidengimo šventę, kuri vyks gruodžio 17 d. 12.00 val. Pamėnkalnio g. 2, Vilniuje. Atminimo lenta skirta vienai ryškiausių XX amžiaus Lietuvos kultūros, visuomenės ir mokslo asmenybių – rašytojai, dramaturgei, litera",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/925704206_1752425693555229_5503947958511611379_n.jpg",
-   "url": "https://fb.me/e/6Qk6Gvgkn",
-   "price": "0 €",
-   "source": "Vilnius Events",
-   "category": "other"
-  },
-  {
-   "id": "3719b3a3f6",
-   "title": "Guided prison tour in English",
-   "start": "2026-12-17T11:00:00.000Z",
-   "end": "2026-12-17T13:00:00.000Z",
-   "venue": "Lukiškių kalėjimas 2.0",
-   "address": "Lukiškių skg. 6, Vilnius",
-   "description": "Guided prison toursIt has never been so easy to escape to a prison.A historical Lukiškės prison complex used for imprisoning people for 115 years is finally welcoming you to explore life behind bars.Through the years this place was used by different regimes to lock up undesirable",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/EID5MWO2JZ/guided-prison-tour-in-english",
-   "source": "Bilietai",
-   "category": "concert"
-  },
-  {
-   "id": "f21d77eec1",
-   "title": "Pasivaikščiojimas dieną Lukiškėse lietuvių kalba",
-   "start": "2026-12-17T11:00:00.000Z",
-   "end": "2026-12-17T13:00:00.000Z",
-   "venue": "Lukiškių kalėjimas 2.0",
-   "address": "Lukiškių skg. 6, Vilnius",
-   "description": "Dar niekada pabėgti į kalėjimą nebuvo taip paprasta. Istorinis ir aukšta tvora apjuostas Lukiškių kalėjimo kompleksas kviečia pasivaikščioti. Lukiškių kalėjimas nėra atsakymas į visus klausimus. Bet kas nenorėtų jo aplankyti? Besidomintys buvusio kalėjimo kasdieniu kalinių gyveni",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/NWBXREGFFM/pasivaiksciojimas-diena-lukiskese-lietuviu-kalba",
-   "source": "Bilietai",
-   "category": "kids"
-  },
-  {
    "id": "579f01de83",
    "title": "Gyvasis gintaras: nuo senųjų dirbtuvių iki šiandienos",
    "start": "2026-12-17T13:00:00+02:00",
@@ -598,6 +417,32 @@
    "price": "0 €",
    "source": "Vilnius Events",
    "category": "talk"
+  },
+  {
+   "id": "42acc3ceba",
+   "title": "Guided prison tour in English",
+   "start": "2026-12-17T12:30:00.000Z",
+   "end": "2026-12-17T14:30:00.000Z",
+   "venue": "Lukiškių kalėjimas 2.0",
+   "address": "Lukiškių skg. 6, Vilnius",
+   "description": "Guided prison toursIt has never been so easy to escape to a prison.A historical Lukiškės prison complex used for imprisoning people for 115 years is finally welcoming you to explore life behind bars.Through the years this place was used by different regimes to lock up undesirable",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/OWKZMA6IAJ/guided-prison-tour-in-english",
+   "source": "Bilietai",
+   "category": "concert"
+  },
+  {
+   "id": "edd104fddd",
+   "title": "Pasivaikščiojimas dieną Lukiškėse lietuvių kalba",
+   "start": "2026-12-17T13:00:00.000Z",
+   "end": "2026-12-17T15:00:00.000Z",
+   "venue": "Lukiškių kalėjimas 2.0",
+   "address": "Lukiškių skg. 6, Vilnius",
+   "description": "Dar niekada pabėgti į kalėjimą nebuvo taip paprasta. Istorinis ir aukšta tvora apjuostas Lukiškių kalėjimo kompleksas kviečia pasivaikščioti. Lukiškių kalėjimas nėra atsakymas į visus klausimus. Bet kas nenorėtų jo aplankyti? Besidomintys buvusio kalėjimo kasdieniu kalinių gyveni",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/YOMOADH2UM/pasivaiksciojimas-diena-lukiskese-lietuviu-kalba",
+   "source": "Bilietai",
+   "category": "kids"
   },
   {
    "id": "b4d137fb2d",
@@ -651,17 +496,30 @@
    "category": "other"
   },
   {
-   "id": "11f2ec4be9",
-   "title": "Kritinis artumas: Lina Lapelytė",
-   "start": "2026-12-17T18:00:00+02:00",
-   "venue": "Šiuolaikinio meno centro (ŠMC) skaitykla",
-   "address": "Vokiečių g. 2 , Vilnius, Lietuva",
-   "description": "Gruodžio 17 d., ketvirtadienį, 18 val. Šiuolaikinio meno centro (ŠMC) skaitykloje vyks penktasis viešų pokalbių ir paskaitų serijos „Kritinis artumas“ renginys. Jo viešnia – menininkė ir kompozitorė Lina Lapelytė, kurios personalinė paroda „Sambūriai“ šiuo metu veikia ŠMC. Šį sus",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/ve.jpg",
-   "url": "https://cac.lt/renginys/kritinis-artumas-lina-lapelyte/",
-   "price": "0 €",
-   "source": "Vilnius Events",
-   "category": "expo"
+   "id": "c50bff5052",
+   "title": "Tradicinių kanklių koncertas LELIUMŲ KANKLĖS",
+   "start": "2026-12-17T16:00:00.000Z",
+   "end": "2026-12-17T17:00:00.000Z",
+   "venue": "Vilniaus apskrities Adomo Mickevičiaus viešoji biblioteka",
+   "address": "Trakų g. 10,Vilnius, Lithuania, Vilnius, VL",
+   "description": "Gruodžio 17 dieną 18 val. bibliotekos Didžiojoje salėje vyks tradicinių kanklių koncertas LELIUMŲ KANKLĖS. 🌟 Tradicinėmis kanklėmis skambinantys muzikantai atliks tiek savos kūrybos kompozicijas, tiek lietuvių liaudies dainų interpretacijas arba net kanklių improvizacijas! Kankl",
+   "image": "https://cdn-az.allevents.in/events6/banners/0269b9f944fcb2985d8b68adf7e7622e6652e05b984fc7321f67364cb606b248-rimg-w960-h540-dce8e8c8-gmir?v=1795647804",
+   "url": "https://allevents.in/vilnius/tradicini%C5%B3-kankli%C5%B3-koncertas-lelium%C5%B2-kankl%C4%96s/200031137249824",
+   "source": "AllEvents",
+   "category": "concert"
+  },
+  {
+   "id": "5111bb2068",
+   "title": "Garso meno festivalis | STEREOSCOPUS II: materija ir fenomenologija garso mene",
+   "start": "2026-12-17T16:00:00.000Z",
+   "end": "2026-12-20T10:00:00.000Z",
+   "venue": "Aušros Vartų g. 7, LT-01304 Vilnius, Lithuania",
+   "address": "Aušros Vartų gatvė 7, LT-01304 Vilnius, Lietuva, Vilnius, VL",
+   "description": "/// 𝐸𝑁 𝐵𝐸𝐿𝐿𝑂𝑊 /// LDS galerija „Arka“ kviečia į tarptautinį festivalį „Stereoscopus II“, kurį sudaro įvietinto garso meno paroda ir teorinis bei praktinis simpoziumas. Festivalis veikia kaip tarpdisciplinė platforma šiuolaikinio garso meno, susieto su vizualiosiomis ir pe",
+   "image": "https://cdn-az.allevents.in/events2/banners/ee02cbf9f03ac5386847db04cb9f23a03423b28298d89b17a4b740ce391583b7-rimg-w960-h540-dc080808-gmir?v=1796248460",
+   "url": "https://allevents.in/vilnius/garso-meno-festivalis-stereoscopus-ii-materija-ir-fenomenologija-garso-mene/200031194947820",
+   "source": "AllEvents",
+   "category": "festival"
   },
   {
    "id": "4f0a420927",
@@ -677,6 +535,19 @@
    "category": "festival"
   },
   {
+   "id": "11f2ec4be9",
+   "title": "Kritinis artumas: Lina Lapelytė",
+   "start": "2026-12-17T18:00:00+02:00",
+   "venue": "Šiuolaikinio meno centro (ŠMC) skaitykla",
+   "address": "Vokiečių g. 2 , Vilnius, Lietuva",
+   "description": "Gruodžio 17 d., ketvirtadienį, 18 val. Šiuolaikinio meno centro (ŠMC) skaitykloje vyks penktasis viešų pokalbių ir paskaitų serijos „Kritinis artumas“ renginys. Jo viešnia – menininkė ir kompozitorė Lina Lapelytė, kurios personalinė paroda „Sambūriai“ šiuo metu veikia ŠMC. Šį sus",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/ve.jpg",
+   "url": "https://cac.lt/renginys/kritinis-artumas-lina-lapelyte/",
+   "price": "0 €",
+   "source": "Vilnius Events",
+   "category": "expo"
+  },
+  {
    "id": "59c7a2d916",
    "title": "Laimonas Noreika. Savas ir nepažintas",
    "start": "2026-12-17T18:00:00+02:00",
@@ -688,45 +559,6 @@
    "price": "0 €",
    "source": "Vilnius Events",
    "category": "film"
-  },
-  {
-   "id": "773f48b81d",
-   "title": "Leliumų kanklės",
-   "start": "2026-12-17T18:00:00+02:00",
-   "venue": "A. Mickevičiaus viešoji biblioteka",
-   "address": "Trakų g. 10 , Vilnius, Lietuva",
-   "description": "„Leliumų kanklės“ – devintasis tradicinių kanklių muzikos vakaras Devintąjį kartą susitinkame, kad išgirstume, kaip skirtingose rankose atgyja kanklių stygos ir kaip senosios melodijos susitinka su šiandienos kūryba, o nauji garsai įsipina į bendrą kanklių skambesį. „Leliumų kank",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/FB-event-cover2.jpg",
-   "url": "https://fb.me/e/4yTUDLK9z",
-   "price": "0 €",
-   "source": "Vilnius Events",
-   "category": "expo"
-  },
-  {
-   "id": "efc374dfdc",
-   "title": "VU Diskusijų klubas apie humorą: iš ko juokiamės ir ką tai pasako apie mus?",
-   "start": "2026-12-17T18:00:00+02:00",
-   "venue": "Lietuvos nacionalinė Martyno Mažvydo biblioteka",
-   "address": "Gedimino pr. 51 , Vilnius, Lietuva",
-   "description": "Kodėl juokaudami kartais visai nenorėdami įžeidžiame kitus? Tokiais atvejais kyla apmąstymų: gal mano juokeliai nesąmojingi? O gal kitas žmogus jų nesupranta? Tačiau ar egzistuoja universalus humoro jausmas? Ar tikrai yra žmonių, kurie jo neturi, o gal tiesiog juokiamės iš skirti",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/VUdiskusija_apie-humora-700x422-1.jpg",
-   "url": "https://fb.me/e/7GG27AS4S",
-   "price": "0 €",
-   "source": "Vilnius Events",
-   "category": "kids"
-  },
-  {
-   "id": "7b88333de7",
-   "title": "„Dialogai su Čiurlioniu“ | Anastasija Šumskaitė",
-   "start": "2026-12-17T18:00:00+02:00",
-   "venue": "M. K. Čiurlionio namai",
-   "address": "Savičiaus g. 11 , Vilnius, Lietuva",
-   "description": "2026-ųjų koncertų ciklą „Dialogai su Čiurlioniu“ užbaigs pianistė Anastasija Šumskaitė. Koncerto programoje skambės: M. K. Čiurlionis – simfoninė poema „Miške“, aranžuotė fortepijonui solo (aranž. prof. C. Efthymiou) F. Chopin – Keturios mazurkos, op. 17 M. Ravel – „Valses nobles",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/FB-covers_pavieniai-koncertai-1-1-1-scaled.png",
-   "url": "https://fb.me/e/8exYX4Yx4",
-   "price": "0 €",
-   "source": "Vilnius Events",
-   "category": "night"
   },
   {
    "id": "9b2c39938b",
@@ -742,6 +574,19 @@
    "category": "other"
   },
   {
+   "id": "7b88333de7",
+   "title": "„Dialogai su Čiurlioniu“ | Anastasija Šumskaitė",
+   "start": "2026-12-17T18:00:00+02:00",
+   "venue": "M. K. Čiurlionio namai",
+   "address": "Savičiaus g. 11 , Vilnius, Lietuva",
+   "description": "2026-ųjų koncertų ciklą „Dialogai su Čiurlioniu“ užbaigs pianistė Anastasija Šumskaitė. Koncerto programoje skambės: M. K. Čiurlionis – simfoninė poema „Miške“, aranžuotė fortepijonui solo (aranž. prof. C. Efthymiou) F. Chopin – Keturios mazurkos, op. 17 M. Ravel – „Valses nobles",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/FB-covers_pavieniai-koncertai-1-1-1-scaled.png",
+   "url": "https://fb.me/e/8exYX4Yx4",
+   "price": "0 €",
+   "source": "Vilnius Events",
+   "category": "night"
+  },
+  {
    "id": "3721249a83",
    "title": "Tetrapak raižinio kalėdinių atvirukų dirbtuvės",
    "start": "2026-12-17T18:00:00+02:00",
@@ -753,6 +598,32 @@
    "price": "20 €",
    "source": "Vilnius Events",
    "category": "talk"
+  },
+  {
+   "id": "efc374dfdc",
+   "title": "VU Diskusijų klubas apie humorą: iš ko juokiamės ir ką tai pasako apie mus?",
+   "start": "2026-12-17T18:00:00+02:00",
+   "venue": "Lietuvos nacionalinė Martyno Mažvydo biblioteka",
+   "address": "Gedimino pr. 51 , Vilnius, Lietuva",
+   "description": "Kodėl juokaudami kartais visai nenorėdami įžeidžiame kitus? Tokiais atvejais kyla apmąstymų: gal mano juokeliai nesąmojingi? O gal kitas žmogus jų nesupranta? Tačiau ar egzistuoja universalus humoro jausmas? Ar tikrai yra žmonių, kurie jo neturi, o gal tiesiog juokiamės iš skirti",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/VUdiskusija_apie-humora-700x422-1.jpg",
+   "url": "https://fb.me/e/7GG27AS4S",
+   "price": "0 €",
+   "source": "Vilnius Events",
+   "category": "kids"
+  },
+  {
+   "id": "773f48b81d",
+   "title": "Leliumų kanklės",
+   "start": "2026-12-17T18:00:00+02:00",
+   "venue": "A. Mickevičiaus viešoji biblioteka",
+   "address": "Trakų g. 10 , Vilnius, Lietuva",
+   "description": "„Leliumų kanklės“ – devintasis tradicinių kanklių muzikos vakaras Devintąjį kartą susitinkame, kad išgirstume, kaip skirtingose rankose atgyja kanklių stygos ir kaip senosios melodijos susitinka su šiandienos kūryba, o nauji garsai įsipina į bendrą kanklių skambesį. „Leliumų kank",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/FB-event-cover2.jpg",
+   "url": "https://fb.me/e/4yTUDLK9z",
+   "price": "0 €",
+   "source": "Vilnius Events",
+   "category": "expo"
   },
   {
    "id": "ef633c255b",
@@ -807,19 +678,6 @@
    "category": "theatre"
   },
   {
-   "id": "a1a5ebf93c",
-   "title": "Jazminų sodas relaksacinės aromatų dirbtuvės",
-   "start": "2026-12-17T18:30:00+02:00",
-   "venue": "Vilnius",
-   "address": "Vilnius, Vilnius, Lietuva",
-   "description": "Šios kvapų edukacinės dirbtuvės sukurtos moteriai, kuri nori bent trumpam sustoti, atsitraukti nuo kasdienio tempo ir patirti laiką ne per pareigas, o per pojūčius, kūrybą ir pasimėgavimą. Jos skirtos tai, kuri žino, kad poilsis nėra tik nieko neveikimas. Kartais tikras atsipalai",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/ChatGPT-vaizdas-2026-10-27-13_14_56-1.png",
-   "url": "https://www.vilnius-events.lt/renginiai/jazmin-sodas-relaksacin-s-aromat-dirbtuv-s-3/",
-   "price": "45 €",
-   "source": "Vilnius Events",
-   "category": "talk"
-  },
-  {
    "id": "796d249fb5",
    "title": "Spektaklis paaugliams ”Pasistengiau”",
    "start": "2026-12-17T18:30:00+02:00",
@@ -831,6 +689,19 @@
    "price": "15 €",
    "source": "Vilnius Events",
    "category": "theatre"
+  },
+  {
+   "id": "a1a5ebf93c",
+   "title": "Jazminų sodas relaksacinės aromatų dirbtuvės",
+   "start": "2026-12-17T18:30:00+02:00",
+   "venue": "Vilnius",
+   "address": "Vilnius, Vilnius, Lietuva",
+   "description": "Šios kvapų edukacinės dirbtuvės sukurtos moteriai, kuri nori bent trumpam sustoti, atsitraukti nuo kasdienio tempo ir patirti laiką ne per pareigas, o per pojūčius, kūrybą ir pasimėgavimą. Jos skirtos tai, kuri žino, kad poilsis nėra tik nieko neveikimas. Kartais tikras atsipalai",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/ChatGPT-vaizdas-2026-10-27-13_14_56-1.png",
+   "url": "https://www.vilnius-events.lt/renginiai/jazmin-sodas-relaksacin-s-aromat-dirbtuv-s-3/",
+   "price": "45 €",
+   "source": "Vilnius Events",
+   "category": "talk"
   },
   {
    "id": "3bd11df40f",
@@ -884,17 +755,17 @@
    "category": "concert"
   },
   {
-   "id": "9ab0f7ba73",
-   "title": "2 METRAI: Linksmiausias Kalėdinis Šou | Vilnius",
+   "id": "d71fd77329",
+   "title": "Premjera: Spektaklis 'OLD DOG NEW TRICKS' (Bush Hartsorn)",
    "start": "2026-12-17T17:00:00.000Z",
-   "end": "2026-12-17T18:30:00.000Z",
-   "venue": "COMPENSA koncertų salė",
-   "address": "Kernavės g. 84, Vilnius",
-   "description": "„2 METRAI“ ruošia didžiausią savo koncertą: scenoje – technologinis iššūkis, Kauno bigbendas ir netikėtumai, kurių net patys atlikėjai nesiryžta prognozuotiDeivis Norvilas ir Rafailas Karpis į didžiąsias Lietuvos arenas atvyksta su nauja programa „Linksmiausias kalėdinis šou“. Šį",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/JAQURT6HY2/2-metrai-linksmiausias-kaledinis-sou-vilnius",
-   "source": "Bilietai",
-   "category": "night"
+   "end": "2026-12-20T17:00:00.000Z",
+   "venue": "Menų spaustuvė/ Arts Printing House",
+   "address": "Šiltadaržio gatvė 6, LT-01124 Vilnius, Lietuva, Vilnius, VL",
+   "description": "Spektaklis „Old Dog New Tricks“ Angliška patarlė apie „seną šunį ir naujus triukus“ ilgainiui tapo patogiu pasiteisinimu, nustatančiu ribas tarp amžiaus, mokymosi ir kūrybinės vertės. Kultūros lauke, kuriame vis dar dominuoja jaunystės estetika, brandus kūnas ir patirtis dažnai n",
+   "image": "https://cdn-az.allevents.in/events6/banners/e17f3d698a2437bf2401408ae319fb431f80d8ccedef39dc74b6aba62aa73bda-rimg-w960-h503-dc485878-gmir?v=1795374593",
+   "url": "https://allevents.in/vilnius/premjera-spektaklis-old-dog-new-tricks-bush-hartsorn/200031100923454",
+   "source": "AllEvents",
+   "category": "film"
   },
   {
    "id": "f035b72652",
@@ -908,6 +779,19 @@
    "url": "https://www.bilietai.lt/renginiai/6MSTCOLV5C/10-tenors-new-program-vilnius",
    "source": "Bilietai",
    "category": "festival"
+  },
+  {
+   "id": "1c19dd4063",
+   "title": "Eimunto Nekrošiaus spektaklis ''Bado meistras''",
+   "start": "2026-12-17T17:00:00.000Z",
+   "end": "2026-12-17T18:30:00.000Z",
+   "venue": "Teatras Meno fortas",
+   "address": "Bernardinų g. 8, Vilnius",
+   "description": "“Bado Meistras” – vienas paskutiniųjų, Franz‘o Kafkos apsakymų, apibendrinantis visą jo kūrybą, etines ir estetines nuostatas, požiūrį į gyvenimą. Tai pasakojimas apie Menininką, gebantį badauti neįtikėtinai ilgai ir sutraukiantį minias susižavėjusių žiūrovų. Deja, laikai ir publ",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/KJ3DMDB5IL/eimunto-nekrosiaus-spektaklis-bado-meistras",
+   "source": "Bilietai",
+   "category": "theatre"
   },
   {
    "id": "99ca4fd694",
@@ -924,17 +808,17 @@
    "category": "concert"
   },
   {
-   "id": "1c19dd4063",
-   "title": "Eimunto Nekrošiaus spektaklis ''Bado meistras''",
+   "id": "9ab0f7ba73",
+   "title": "2 METRAI: Linksmiausias Kalėdinis Šou | Vilnius",
    "start": "2026-12-17T17:00:00.000Z",
    "end": "2026-12-17T18:30:00.000Z",
-   "venue": "Teatras Meno fortas",
-   "address": "Bernardinų g. 8, Vilnius",
-   "description": "“Bado Meistras” – vienas paskutiniųjų, Franz‘o Kafkos apsakymų, apibendrinantis visą jo kūrybą, etines ir estetines nuostatas, požiūrį į gyvenimą. Tai pasakojimas apie Menininką, gebantį badauti neįtikėtinai ilgai ir sutraukiantį minias susižavėjusių žiūrovų. Deja, laikai ir publ",
+   "venue": "COMPENSA koncertų salė",
+   "address": "Kernavės g. 84, Vilnius",
+   "description": "„2 METRAI“ ruošia didžiausią savo koncertą: scenoje – technologinis iššūkis, Kauno bigbendas ir netikėtumai, kurių net patys atlikėjai nesiryžta prognozuotiDeivis Norvilas ir Rafailas Karpis į didžiąsias Lietuvos arenas atvyksta su nauja programa „Linksmiausias kalėdinis šou“. Šį",
    "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/KJ3DMDB5IL/eimunto-nekrosiaus-spektaklis-bado-meistras",
+   "url": "https://www.bilietai.lt/renginiai/JAQURT6HY2/2-metrai-linksmiausias-kaledinis-sou-vilnius",
    "source": "Bilietai",
-   "category": "theatre"
+   "category": "night"
   },
   {
    "id": "fc52c4e78a",
@@ -951,19 +835,6 @@
    "category": "film"
   },
   {
-   "id": "c7a0321723",
-   "title": "LNDT | Laura Kutkaitė. MOKYK MANE, rež. Laura KUTKAITĖ",
-   "start": "2026-12-17T17:00:00.000Z",
-   "end": "2026-12-17T19:45:00.000Z",
-   "venue": "Lietuvos nacionalinis dramos teatras",
-   "address": "Gedimino pr. 4, Vilnius",
-   "description": "Dramaturgė ir režisierė — Laura KUTKAITĖTekstų autoriai — Laura KUTKAITĖ bendradarbiaujant su aktoriaisDramaturgijos konsultantė — Marija KAVTARADZEScenografė — Paulina TURAUSKAITĖKostiumų dailininkė — Liucija KVAŠYTĖKompozitorė — Agnė MATULEVIČIŪTĖChoreografės — Greta GRINEVIČIŪ",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/O4UVYDMUMF/lndt-laura-kutkaite-mokyk-mane-rez-laura-kutkaite",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
    "id": "b16a2ea1d8",
    "title": "Spektaklis ''Old Dog New Tricks''",
    "start": "2026-12-17T17:00:00.000Z",
@@ -974,6 +845,19 @@
    "image": "https://www.bilietai.lt/#/schema/image/1",
    "url": "https://www.bilietai.lt/renginiai/S337MYWRKO/spektaklis-old-dog-new-tricks",
    "price": "0 €",
+   "source": "Bilietai",
+   "category": "theatre"
+  },
+  {
+   "id": "c7a0321723",
+   "title": "LNDT | Laura Kutkaitė. MOKYK MANE, rež. Laura KUTKAITĖ",
+   "start": "2026-12-17T17:00:00.000Z",
+   "end": "2026-12-17T19:45:00.000Z",
+   "venue": "Lietuvos nacionalinis dramos teatras",
+   "address": "Gedimino pr. 4, Vilnius",
+   "description": "Dramaturgė ir režisierė — Laura KUTKAITĖTekstų autoriai — Laura KUTKAITĖ bendradarbiaujant su aktoriaisDramaturgijos konsultantė — Marija KAVTARADZEScenografė — Paulina TURAUSKAITĖKostiumų dailininkė — Liucija KVAŠYTĖKompozitorė — Agnė MATULEVIČIŪTĖChoreografės — Greta GRINEVIČIŪ",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/O4UVYDMUMF/lndt-laura-kutkaite-mokyk-mane-rez-laura-kutkaite",
    "source": "Bilietai",
    "category": "theatre"
   },
@@ -991,17 +875,17 @@
    "category": "kids"
   },
   {
-   "id": "69f0afb460",
-   "title": "Martos Finkelštein solinis koncertas",
+   "id": "24d023d8bb",
+   "title": "10 tenors | Nauja programa",
    "start": "2026-12-17T19:00:00+02:00",
-   "venue": "Sapiegų rūmai",
-   "address": "L. Sapiegos g. 13, Vilnius, Lietuva",
-   "description": "Gruodžio 17 d. 19 val. Marta Finkelštein sugrįš į Sapiegų rūmus ir pristatys solinę fortepijono programą „the more I escape, the more I become“. Marta Finkelštein – Vilniuje gyvenanti atlikėja ir muzikos kuratorė, savo veikloje jungianti meninius tyrimus ir kūrybą. Ji domisi klas",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/Screenshot-2026-11-25-at-18.18.54-1-copy-1-.jpg",
-   "url": "https://sapiegurumai.lt/",
-   "price": "15 €",
+   "venue": "ARENA VILNIUS",
+   "address": "Ozo g. 14 , Vilnius, Lietuva",
+   "description": "10 italų tenorų grįžta į Lietuvą su nauja grandiozine programa! Jau šį gruodį Vilnius ir Klaipėda taps tikro muzikinio šventės centro dalimi. Scenoje pasirodys 10 nuostabių italų tenorų, lydimų daugiau nei 40 muzikantų simfoninio orkestro, kurie žiūrovams padovanos nepamirštamą g",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/VE-Main-maketas-700x422px-76-.png",
+   "url": "https://www.vilnius-events.lt/renginiai/10-tenors-nauja-programa/",
+   "price": "46.80 €",
    "source": "Vilnius Events",
-   "category": "concert"
+   "category": "festival"
   },
   {
    "id": "bf1d6ea3ba",
@@ -1017,17 +901,17 @@
    "category": "film"
   },
   {
-   "id": "24d023d8bb",
-   "title": "10 tenors | Nauja programa",
+   "id": "69f0afb460",
+   "title": "Martos Finkelštein solinis koncertas",
    "start": "2026-12-17T19:00:00+02:00",
-   "venue": "ARENA VILNIUS",
-   "address": "Ozo g. 14 , Vilnius, Lietuva",
-   "description": "10 italų tenorų grįžta į Lietuvą su nauja grandiozine programa! Jau šį gruodį Vilnius ir Klaipėda taps tikro muzikinio šventės centro dalimi. Scenoje pasirodys 10 nuostabių italų tenorų, lydimų daugiau nei 40 muzikantų simfoninio orkestro, kurie žiūrovams padovanos nepamirštamą g",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/VE-Main-maketas-700x422px-76-.png",
-   "url": "https://www.vilnius-events.lt/renginiai/10-tenors-nauja-programa/",
-   "price": "46.80 €",
+   "venue": "Sapiegų rūmai",
+   "address": "L. Sapiegos g. 13, Vilnius, Lietuva",
+   "description": "Gruodžio 17 d. 19 val. Marta Finkelštein sugrįš į Sapiegų rūmus ir pristatys solinę fortepijono programą „the more I escape, the more I become“. Marta Finkelštein – Vilniuje gyvenanti atlikėja ir muzikos kuratorė, savo veikloje jungianti meninius tyrimus ir kūrybą. Ji domisi klas",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/12/Screenshot-2026-11-25-at-18.18.54-1-copy-1-.jpg",
+   "url": "https://sapiegurumai.lt/",
+   "price": "15 €",
    "source": "Vilnius Events",
-   "category": "festival"
+   "category": "concert"
   },
   {
    "id": "1966fd0645",
@@ -1056,16 +940,29 @@
    "category": "other"
   },
   {
+   "id": "451aaf101e",
+   "title": "Tai Bent Kalėdos",
+   "start": "2026-12-17T18:00:00.000Z",
+   "venue": "What a Jazz dance studio",
+   "address": "Lukiškių skg. 6,Vilnius, Lithuania, Vilnius, VL",
+   "description": "Šventinis What a Jazz žiburėlis 🔥 Ne paslaptis, kad džiazas yra žiemos švenčių garso takelis, o mes kviečiame švęsti šokant – be tikrai ypatingos gyvos muzikos, paruošime šventinę programą, atsinešk šokių batus ir užkandžių! Vietų kiekis ribotas, įsigyk bilietą iš anksto. 🗓 Dat",
+   "image": "https://cdn-az.allevents.in/events4/banners/cae049d79e08dca45cc7adae1145f7c0de4a655a4ae701f4b50d353cf99522ce-rimg-w1200-h676-dc182828-gmir?v=1793882549",
+   "url": "https://allevents.in/vilnius/tai-bent-kal%C4%97dos/200030976838729",
+   "price": "20 €",
+   "source": "AllEvents",
+   "category": "theatre"
+  },
+  {
    "id": "cf59ac9b9a",
    "title": "Benas Aleksandravičius | PIANO EXCLUSIVE",
    "start": "2026-12-17T18:00:00.000Z",
    "end": "2026-12-17T19:30:00.000Z",
    "venue": "LVSO koncertų salė",
-   "address": "Vilniaus g. 6, Vilnius",
-   "description": "Praėjus metams norisi pakartoti tai, ką jau pavyko padaryti mažoje teatro scenoje tik šį kartą tai - ambicingiausias PIANO EXCLUSIVE žingsnis. Labai noriu šiuos savo metus užbaigti būtent taip ir nekantrauju iki pianino akordų nurengti mūsų naujausio albumo dainas.Labai visų lauk",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/6FFNSHCLET/benas-aleksandravicius-piano-exclusive",
-   "source": "Bilietai",
+   "address": "Vilniaus g. 6-1,Vilnius, Lithuania, Vilnius, VL",
+   "description": "Praėjus metams norisi pakartoti tai, ką jau pavyko padaryti mažoje teatro scenoje tik šį kartą tai - ambicingiausias PIANO EXCLUSIVE žingsnis. Labai noriu šiuos savo metus užbaigti būtent taip ir nekantrauju iki pianino akordų nurengti mūsų naujausio albumo dainas. Labai visų lau",
+   "image": "https://cdn-az.allevents.in/events2/banners/be687564f2fdc1155f808c3aaee4dd8cb13355adbad0ab70a5c795f477d2e111-rimg-w1200-h618-dce8e8e8-gmir?v=1786559742",
+   "url": "https://allevents.in/vilnius/benas-aleksandravi%C4%8Dius-piano-exclusive/200030507529805",
+   "source": "AllEvents",
    "category": "theatre"
   },
   {
@@ -1080,30 +977,6 @@
    "price": "8 €",
    "source": "Vilnius Events",
    "category": "theatre"
-  },
-  {
-   "id": "314667af1c",
-   "title": "Tai bent Kalėdos",
-   "start": "2026-12-17T20:00:00+02:00",
-   "venue": "Vilnius",
-   "description": "Šventinis What a Jazz žiburėlis Ne paslaptis, kad džiazas yra žiemos švenčių garso takelis, o mes kviečiame švęsti šokant – be tikrai ypatingos gyvos muzikos, paruošime šventinę programą, atsinešk šokių batus ir užkandžių!Vietų kiekis ribotas, įsigyk bilietą iš anksto. Data: Gruo",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/VE-Main-maketas-700x422px-35-.png",
-   "url": "https://www.facebook.com/events/3592640790906946",
-   "price": "20 €",
-   "source": "Vilnius Events",
-   "category": "concert"
-  },
-  {
-   "id": "0d80625a66",
-   "title": "KAIMYNAI GROJA: Tomas Vėjas",
-   "start": "2026-12-17T19:00:00.000Z",
-   "venue": "Švitrigailos 29, 03209 Vilnius, Lithuania",
-   "address": "Švitrigailos gatvė 29, LT-03209 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Šį ketvirtadienį šventinį 2026-ųjų žiemos balaganą LOFTE atidaro jums ir mums net ne gerai, o geriausiai žinomas – TOMAS VĖJAS. Kalėdinę muziką paliekam prekybcentriams, o patys šventes pradedam šokių aikštelėj. Kviečiam ir laukiam – yra apie ką ir pašokt ir pasitart. ______ KAIM",
-   "image": "https://cdn-az.allevents.in/events10/banners/54abc8d3ec9f377a79bf4f7bca284a142fa399ffd1b5e1fbf9339cc8b8e46574-rimg-w960-h960-dce82808-gmir?v=1797267786",
-   "url": "https://allevents.in/vilnius/kaimynai-groja-tomas-v%C4%97jas/200031292091006",
-   "source": "AllEvents",
-   "category": "expo"
   },
   {
    "id": "c5b99bf554",
@@ -1132,6 +1005,19 @@
    "category": "concert"
   },
   {
+   "id": "41f02596b6",
+   "title": "Eimunto Nekrošiaus spektaklių muzika | Jaunimo teatras",
+   "start": "2026-12-18T00:00:00+02:00",
+   "end": "2026-12-18T00:00:00+02:00",
+   "venue": "Jaunimo teatras",
+   "address": "Arklių gatvė 5, LT-01305 Vilnius, Lietuva, Vilnius, VL",
+   "description": "Eimunto Nekrošiaus spektaklių muzika 2026 m. gruodžio 18 d. Valstybinis jaunimo teatras, Vilnius „Eimunto Nekrošiaus spektaklių muzika“ – teatralizuotas koncertas, kuriame į vientisą sceninį pasakojimą susilieja gyvai atliekama orkestro ir solistų muzik",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85YzMwMDMzNDkxODFkNzExNmQ2Y2NkNTA4ZTgyNTQxYzEyOWQ3Mjc2Y2YwYjNjZjE1ODliYTZjYWRkNDhlOTkzLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc4ODI4NzE0MQ.avif",
+   "url": "https://allevents.in/vilnius/eimunto-nekro%C5%A1iaus-spektakli%C5%B3-muzika-jaunimo-teatras/200030440318733",
+   "source": "AllEvents",
+   "category": "theatre"
+  },
+  {
    "id": "0970ba2341",
    "title": "Abonementas | ''ADMITA'' Lietuvos plaukimo čempionatas",
    "start": "2026-12-18T07:00:00.000Z",
@@ -1156,19 +1042,6 @@
    "url": "https://www.bilietai.lt/renginiai/CZH6YU3A3R/admita-lietuvos-plaukimo-cempionatas-1-diena",
    "source": "Bilietai",
    "category": "other"
-  },
-  {
-   "id": "4be7d822c0",
-   "title": "Raganiukės žiemos pasaka. Su Kalėdų seneliu",
-   "start": "2026-12-18T08:00:00.000Z",
-   "end": "2026-12-18T09:00:00.000Z",
-   "venue": "Raganiukės teatras",
-   "address": "S. Stanevičiaus g. 24, Vilnius",
-   "description": "Kalėdine pasaka kvepiantis spektaklis vaikamsPastatytas pagal žymaus vokiečių vaikų rašytojo Otfrydo Proislerio knygą!Ar žinote, iš kur atsirado Raganiukė?Šiame nuotaikingame ir šiltame spektaklyje pagaliau sužinosite tikrąją Raganiukės istoriją!Kartu su savo ištikimu draugu Besm",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/OTNASN3QXD/raganiukes-ziemos-pasaka-su-kaledu-seneliu",
-   "source": "Bilietai",
-   "category": "kids"
   },
   {
    "id": "47108264b9",
@@ -1210,17 +1083,17 @@
    "category": "kids"
   },
   {
-   "id": "27005ce6a4",
-   "title": "Kalėdinis POP-UP Shop",
+   "id": "91981ed32c",
+   "title": "Raganiukės žiemos pasaka su Kalėdų seneliu",
    "start": "2026-12-18T10:00:00.000Z",
-   "end": "2026-12-19T16:00:00.000Z",
-   "venue": "Švitrigailos g 11K-108, Vilnius, Lithuania",
-   "address": "Švitrigailos gatvė 11k, LT-03228 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Atveriam duris jums ! VALDASSTUDIO BOC’CARO LAB RUTRUT",
-   "image": "https://cdn-az.allevents.in/events10/banners/ed89f50b265094af3e4556adb61a6dc876c36bb02fd69b8a73b4f98bd6ef88bf-rimg-w1200-h800-dc080808-gmir?v=1797118262",
-   "url": "https://allevents.in/vilnius/kal%C4%97dinis-pop-up-shop/200031280156602",
-   "source": "AllEvents",
-   "category": "other"
+   "end": "2026-12-18T11:00:00.000Z",
+   "venue": "Raganiukės teatras",
+   "address": "S. Stanevičiaus g. 24, Vilnius",
+   "description": "SVARBI INFORMACIJA TĖVELIAMS/AUKLĖTOJOMS KALĖDŲ SENELIS PO ŠIO SPEKTAKLIO DALINA DOVANAS VAIKAMS.Jūs galite:• Įsigyti Raganiukės teatro dovanėlę perkant bilietą. Pasirinkite tinkamą kainos kategoriją ,,Su dovanėlė\". Renginio dieną būtina prieiti prie Raganiukės teatro kavinės ir ",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/ZMUIBH67K7/raganiukes-ziemos-pasaka-su-kaledu-seneliu",
+   "source": "Bilietai",
+   "category": "kids"
   },
   {
    "id": "8cb720c9be",
@@ -1234,6 +1107,19 @@
    "url": "https://www.bilietai.lt/renginiai/NGNHIW64OJ/istorine-literaturine-ekskursija-amor-omnia-vincit-arba-3-zymiausios-ldk-meiles-istorijos",
    "source": "Bilietai",
    "category": "expo"
+  },
+  {
+   "id": "bbfa883fcd",
+   "title": "Guided prison tour in English",
+   "start": "2026-12-18T11:30:00.000Z",
+   "end": "2026-12-18T13:30:00.000Z",
+   "venue": "Lukiškių kalėjimas 2.0",
+   "address": "Lukiškių skg. 6, Vilnius",
+   "description": "Guided prison toursIt has never been so easy to escape to a prison.A historical Lukiškės prison complex used for imprisoning people for 115 years is finally welcoming you to explore life behind bars.Through the years this place was used by different regimes to lock up undesirable",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/GPO3LASQUP/guided-prison-tour-in-english",
+   "source": "Bilietai",
+   "category": "concert"
   },
   {
    "id": "3750aed205",
@@ -1261,19 +1147,6 @@
    "url": "https://www.bilietai.lt/renginiai/HGJ2PDX72Q/istorine-literaturine-ekskursija-zydu-paveldo-tema-bei-mir-bist-du-schoen",
    "source": "Bilietai",
    "category": "expo"
-  },
-  {
-   "id": "8aab9ac0c8",
-   "title": "Guided prison tour in English",
-   "start": "2026-12-18T14:00:00.000Z",
-   "end": "2026-12-18T16:00:00.000Z",
-   "venue": "Lukiškių kalėjimas 2.0",
-   "address": "Lukiškių skg. 6, Vilnius",
-   "description": "Guided prison toursIt has never been so easy to escape to a prison.A historical Lukiškės prison complex used for imprisoning people for 115 years is finally welcoming you to explore life behind bars.Through the years this place was used by different regimes to lock up undesirable",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/Q5HV6KRKPA/guided-prison-tour-in-english",
-   "source": "Bilietai",
-   "category": "concert"
   },
   {
    "id": "854f8d97dd",
@@ -1315,16 +1188,17 @@
    "category": "talk"
   },
   {
-   "id": "b5e9ef8468",
-   "title": "Eimunto Nekrošiaus spektaklių muzika | Jaunimo teatras",
+   "id": "6a2fd6c942",
+   "title": "Šventinis spektaklis. Spragtukas",
    "start": "2026-12-18T16:00:00.000Z",
-   "end": "2026-12-18T00:00:00+02:00",
-   "venue": "Jaunimo teatras",
-   "address": "Arklių gatvė 5, LT-01305 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Eimunto Nekrošiaus spektaklių muzika 2026 m. gruodžio 18 d. Valstybinis jaunimo teatras, Vilnius „Eimunto Nekrošiaus spektaklių muzika“ – teatralizuotas koncertas, kuriame į vientisą sceninį pasakojimą susilieja gyvai atliekama orkestro ir solistų muzik",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy85YzMwMDMzNDkxODFkNzExNmQ2Y2NkNTA4ZTgyNTQxYzEyOWQ3Mjc2Y2YwYjNjZjE1ODliYTZjYWRkNDhlOTkzLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc4ODI4NzE0MQ.avif",
-   "url": "https://allevents.in/vilnius/eimunto-nekro%C5%A1iaus-spektakli%C5%B3-muzika-jaunimo-teatras/200030440318733",
-   "source": "AllEvents",
+   "end": "2026-12-18T17:00:00.000Z",
+   "venue": "Raganiukės teatras",
+   "address": "S. Stanevičiaus g. 24, Vilnius",
+   "description": "Muzikinis, spalvų ir judesio spektaklis visai šeimaiSpektaklis pastatytas pagal vokiečių romantiko Ernesto Theodoro Amadėjaus Hoffmanno pasaką „Spragtukas ir pelių karalius“, kuri jau daugiau nei 200 metų žavi pasaulį.„Spragtukas“ – tai stebuklinga žiemos pasaka, kupina muzikos, ",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/WQZ5NFZTXC/sventinis-spektaklis-spragtukas",
+   "price": "15.60 €",
+   "source": "Bilietai",
    "category": "theatre"
   },
   {
@@ -1341,20 +1215,6 @@
    "category": "concert"
   },
   {
-   "id": "6a2fd6c942",
-   "title": "Šventinis spektaklis. Spragtukas",
-   "start": "2026-12-18T16:00:00.000Z",
-   "end": "2026-12-18T17:00:00.000Z",
-   "venue": "Raganiukės teatras",
-   "address": "S. Stanevičiaus g. 24, Vilnius",
-   "description": "Muzikinis, spalvų ir judesio spektaklis visai šeimaiSpektaklis pastatytas pagal vokiečių romantiko Ernesto Theodoro Amadėjaus Hoffmanno pasaką „Spragtukas ir pelių karalius“, kuri jau daugiau nei 200 metų žavi pasaulį.„Spragtukas“ – tai stebuklinga žiemos pasaka, kupina muzikos, ",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/WQZ5NFZTXC/sventinis-spektaklis-spragtukas",
-   "price": "15.60 €",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
    "id": "4b01d8bc53",
    "title": "TARPTAUTINIO ANIMACINIŲ FILMŲ FESTIVALIO TINDIRINDIS 2026 NUGALĖTOJŲ PROGRAMA",
    "start": "2026-12-18T18:00:00+02:00",
@@ -1368,19 +1228,6 @@
    "category": "film"
   },
   {
-   "id": "0abeb90889",
-   "title": "Eimunto Nekrošiaus spektaklių muzika",
-   "start": "2026-12-18T18:00:00+02:00",
-   "venue": "Valstybinis jaunimo teatras",
-   "address": "Arklių g. 5 , Vilnius, Lietuva",
-   "description": "Yra spektaklių, kurių nebepamatysime. Bet juos vis dar galime išgirsti. Gruodžio 18 d. Valstybiniame jaunimo teatre gyvai skambės muzika iš žymiausių Eimunto Nekrošiaus spektaklių – „Hamleto“, „Otelo“, „Makbeto“, „Fausto“, „Vyšnių sodo“, „Metų“, „Ivanovo“, „Dieviškosios komedijos",
-   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/spektakliu-muzika-guru.jpeg",
-   "url": "https://guru.lt/event/eimunto-nekrosiaus-spektakliu-muzika-jaunimo-teatras-vilnius",
-   "price": "45 €",
-   "source": "Vilnius Events",
-   "category": "theatre"
-  },
-  {
    "id": "c4907b5e9f",
    "title": "Fluxus ritualai: numirk, susituok, išsiskirk",
    "start": "2026-12-18T18:00:00+02:00",
@@ -1392,6 +1239,19 @@
    "price": "0 €",
    "source": "Vilnius Events",
    "category": "talk"
+  },
+  {
+   "id": "0abeb90889",
+   "title": "Eimunto Nekrošiaus spektaklių muzika",
+   "start": "2026-12-18T18:00:00+02:00",
+   "venue": "Valstybinis jaunimo teatras",
+   "address": "Arklių g. 5 , Vilnius, Lietuva",
+   "description": "Yra spektaklių, kurių nebepamatysime. Bet juos vis dar galime išgirsti. Gruodžio 18 d. Valstybiniame jaunimo teatre gyvai skambės muzika iš žymiausių Eimunto Nekrošiaus spektaklių – „Hamleto“, „Otelo“, „Makbeto“, „Fausto“, „Vyšnių sodo“, „Metų“, „Ivanovo“, „Dieviškosios komedijos",
+   "image": "https://www.vilnius-events.lt/wp-content/uploads/2026/11/spektakliu-muzika-guru.jpeg",
+   "url": "https://guru.lt/event/eimunto-nekrosiaus-spektakliu-muzika-jaunimo-teatras-vilnius",
+   "price": "45 €",
+   "source": "Vilnius Events",
+   "category": "theatre"
   },
   {
    "id": "004b0e66a8",
@@ -1497,6 +1357,19 @@
    "category": "festival"
   },
   {
+   "id": "7f09fd20cd",
+   "title": "Džiazas. Fortepijonas. Solo | Egidijus Buožis",
+   "start": "2026-12-18T17:00:00.000Z",
+   "end": "2026-12-18T18:15:00.000Z",
+   "venue": "Muzikos magijos klubas",
+   "address": "Šv. Stepono g. 12, Vilnius",
+   "description": "Džiazo pianistas ir kompozitorius Egidijus Buožis žinomas tiek mūsų šalyje, tiek už jos ribų – yra grojęs ir įrašinėjęs albumus su tokiomis pasaulinio lygio žvaigždėmis kaip Al Di Meola, Brian Bromberg ar Lars Danielsson.Koncertas unikalus tiek savo formatu, tiek turiniu – pianis",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/ZLP2KEBS24/dziazas-fortepijonas-solo-egidijus-buozis",
+   "source": "Bilietai",
+   "category": "concert"
+  },
+  {
    "id": "548f27ec86",
    "title": "GIPSY KINGS",
    "start": "2026-12-18T17:00:00.000Z",
@@ -1510,17 +1383,18 @@
    "category": "concert"
   },
   {
-   "id": "7f09fd20cd",
-   "title": "Džiazas. Fortepijonas. Solo | Egidijus Buožis",
+   "id": "1026b028de",
+   "title": "Spektaklis ''Old Dog New Tricks''",
    "start": "2026-12-18T17:00:00.000Z",
-   "end": "2026-12-18T18:15:00.000Z",
-   "venue": "Muzikos magijos klubas",
-   "address": "Šv. Stepono g. 12, Vilnius",
-   "description": "Džiazo pianistas ir kompozitorius Egidijus Buožis žinomas tiek mūsų šalyje, tiek už jos ribų – yra grojęs ir įrašinėjęs albumus su tokiomis pasaulinio lygio žvaigždėmis kaip Al Di Meola, Brian Bromberg ar Lars Danielsson.Koncertas unikalus tiek savo formatu, tiek turiniu – pianis",
+   "end": "2026-12-18T18:00:00.000Z",
+   "venue": "MENŲ SPAUSTUVĖ",
+   "address": "Šiltadaržio g. 6, Vilnius",
+   "description": "Angliška patarlė apie „seną šunį ir naujus triukus“ ilgainiui tapo patogiu pasiteisinimu, nustatančiu ribas tarp amžiaus, mokymosi ir kūrybinės vertės. Kultūros lauke, kuriame vis dar dominuoja jaunystės estetika, brandus kūnas ir patirtis dažnai nustumiami į paraštes. Spektaklis",
    "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/ZLP2KEBS24/dziazas-fortepijonas-solo-egidijus-buozis",
+   "url": "https://www.bilietai.lt/renginiai/LRE53S2HL2/spektaklis-old-dog-new-tricks",
+   "price": "0 €",
    "source": "Bilietai",
-   "category": "concert"
+   "category": "theatre"
   },
   {
    "id": "1a4ab8a98f",
@@ -1549,20 +1423,6 @@
    "category": "theatre"
   },
   {
-   "id": "1026b028de",
-   "title": "Spektaklis ''Old Dog New Tricks''",
-   "start": "2026-12-18T17:00:00.000Z",
-   "end": "2026-12-18T18:00:00.000Z",
-   "venue": "MENŲ SPAUSTUVĖ",
-   "address": "Šiltadaržio g. 6, Vilnius",
-   "description": "Angliška patarlė apie „seną šunį ir naujus triukus“ ilgainiui tapo patogiu pasiteisinimu, nustatančiu ribas tarp amžiaus, mokymosi ir kūrybinės vertės. Kultūros lauke, kuriame vis dar dominuoja jaunystės estetika, brandus kūnas ir patirtis dažnai nustumiami į paraštes. Spektaklis",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/LRE53S2HL2/spektaklis-old-dog-new-tricks",
-   "price": "0 €",
-   "source": "Bilietai",
-   "category": "theatre"
-  },
-  {
    "id": "45a08fe9bc",
    "title": "SPEKTAKLIO „YPATINGA DIENA” PREMJERA",
    "start": "2026-12-18T19:00:00+02:00",
@@ -1574,6 +1434,19 @@
    "price": "0 €",
    "source": "Vilnius Events",
    "category": "film"
+  },
+  {
+   "id": "c26c2a13af",
+   "title": "Dūdos ir būgnai: Mood Sellers",
+   "start": "2026-12-18T18:00:00.000Z",
+   "end": "2026-12-18T20:00:00.000Z",
+   "venue": "Estradà",
+   "address": "Vilniaus g. 22-3, Vilnius",
+   "description": "Dūdos ir būgnai: Mood Sellers„Mood Sellers” prieš pat šventes grįžta į „Estrãdą” ir tęsia gražią tradiciją. Net trečias „Mood Sellers” prieššventinis koncertas adresu Vilniaus g. 22-3 ir, smarkiai tikėtina, vėl sausakimša „Estradà”. Kas buvo ankstesniuose koncertuose, puikiai žin",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/SFFBCDU5EA/dudos-ir-bugnai-mood-sellers",
+   "source": "Bilietai",
+   "category": "concert"
   },
   {
    "id": "61ac478f05",
@@ -1598,19 +1471,6 @@
    "description": "Renginio aprašas:punktò Vilniuje punktò Vilniuje punktò Vilniuje punktò.Vilniuje punktò bus vau bus čiki bus piki bus osm bus vavovyva bus ou nou bus ou jes kūl nais bjutiful agli krindž biznis flou kreizi veird fani sed fukt čiop čiop vaild wtf.Vilniuje puntò Vilniuje puntò Viln",
    "image": "https://www.bilietai.lt/#/schema/image/1",
    "url": "https://www.bilietai.lt/renginiai/POPV5ILGIE/punkto-vilnius-euro-tour-2026",
-   "source": "Bilietai",
-   "category": "concert"
-  },
-  {
-   "id": "c26c2a13af",
-   "title": "Dūdos ir būgnai: Mood Sellers",
-   "start": "2026-12-18T18:00:00.000Z",
-   "end": "2026-12-18T20:00:00.000Z",
-   "venue": "Estradà",
-   "address": "Vilniaus g. 22-3, Vilnius",
-   "description": "Dūdos ir būgnai: Mood Sellers„Mood Sellers” prieš pat šventes grįžta į „Estrãdą” ir tęsia gražią tradiciją. Net trečias „Mood Sellers” prieššventinis koncertas adresu Vilniaus g. 22-3 ir, smarkiai tikėtina, vėl sausakimša „Estradà”. Kas buvo ankstesniuose koncertuose, puikiai žin",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/SFFBCDU5EA/dudos-ir-bugnai-mood-sellers",
    "source": "Bilietai",
    "category": "concert"
   },
@@ -1651,6 +1511,30 @@
    "url": "https://www.bilietai.lt/renginiai/IZ42UNWQQJ/pasivaiksciojimas-nakti-lukiskese-lietuviu-kalba",
    "source": "Bilietai",
    "category": "kids"
+  },
+  {
+   "id": "b9741e0b8d",
+   "title": "STAND-UP VILNIUJE! GRUODŽIO TAURĖ IR METŲ FINALAS – GERIAUSI 2026 M. LIETUVOS KOMIKAI!",
+   "start": "2026-12-18T19:30:00.000Z",
+   "venue": "Vienuolio g. 4, Vilnius",
+   "address": "A. Vienuolio gatvė 4, LT-01104 Vilnius, Lietuva, Vilnius, VL",
+   "description": "STAND-UP VILNIUJE! GRUODŽIO TAURĖ IR METŲ FINALAS – GERIAUSI 2026 M. LIETUVOS KOMIKAI! 🎄 GRUODŽIO 18 D. • PENKTADIENIS 🏆 2026 M. LIETUVOS HUMORO ČEMPIONATAS • GRUODŽIO TAURĖ IR METŲ FINALAS Svarbiausias metų žaidimas! Paskutinis ir svarbiausias stand-up komedijos vakaras prieš ",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy83ZDNkMTI3ZjY4MTI3NmJmY2RmMjdkNjIxZGU0MzQwNjI4ZWJjNmU5MTNiYTg2YmUyN2NlZGNjM2UxZGU0ZmRkLXJpbWctdzk2MC1oNTQwLWRjMDgwODA4LWdtaXI_dj0xNzk3MTYwMjk4.avif",
+   "url": "https://allevents.in/vilnius/stand-up-vilniuje-gruod%C5%BDio-taur%C4%96-ir-met%C5%B2-finalas-geriausi-2026-m-lietuvos-komikai/200031282386938",
+   "source": "AllEvents",
+   "category": "theatre"
+  },
+  {
+   "id": "fdf3400d44",
+   "title": "GIRLS NIGHT",
+   "start": "2026-12-18T21:00:00.000Z",
+   "venue": "Liejyklos g. 3, Vilnius, Lithuania",
+   "address": "Liejyklos gatvė 3, LT-01120 Vilnius, Lietuva, Vilnius, VL",
+   "description": "HELL?A CLUB GIRLS NIGHT 12.18 ONLY FEMALE DJs HOUSE • MELODIC TECHNO • TECHNO • HARD TECHNO FREE ENTRY 🎀 Wear something pink or add a pink detail to your outfit and get a FREE cocktail! 🥂 Every girl will receive a €2 drink discount voucher at the entrance. SEE YOU ON THE DANCEF",
+   "image": "https://cdn-az.allevents.in/events1/banners/2820d3c4ae8ecb49c86f06fbb9f89d5b806786635649b10d00cfa1394e69c880-rimg-w1086-h1448-dc380818-gmir?v=1797028208",
+   "url": "https://allevents.in/vilnius/girls-night/200031275718108",
+   "source": "AllEvents",
+   "category": "night"
   },
   {
    "id": "f9fb673716",
@@ -1759,19 +1643,6 @@
    "category": "kids"
   },
   {
-   "id": "cfecba4906",
-   "title": "Tapybos vakaras: Kalėdų portretas",
-   "start": "2026-12-19T10:00:00.000Z",
-   "end": "2026-12-19T13:00:00.000Z",
-   "venue": "Dvi taurės meno tapybos studija - dvaras",
-   "address": "S. Konarskio g. 35A, Vilnius",
-   "description": "Ieškote išskirtinės kalėdų dovanos? Norite papuošti namus tvaria dekoracija, kuri džiugins ne vienerius metus? O gal kaip tik norite pabėgti nuo viso prieššventinio šurmulio, atsipalaiduoti ir gerai praleisti laiką? Nesvarbu, koks jūsų tikslas, – mūsų studijoje tapyti gali kiekvi",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/ZPGGS5ZB7U/tapybos-vakaras-kaledu-portretas",
-   "source": "Bilietai",
-   "category": "other"
-  },
-  {
    "id": "cbc5a5e526",
    "title": "Exclusive Lukiškės Prison Experience: Story You Can Taste",
    "start": "2026-12-19T10:00:00.000Z",
@@ -1781,6 +1652,19 @@
    "description": "History is not only seen and heard. It can also be smelled, and from now on - tasted.A historical Lukiškės prison complex used for imprisoning people for 115 years invites you to an exclusive experience where authentic history meets a sensory culinary journey.Through the decades,",
    "image": "https://www.bilietai.lt/#/schema/image/1",
    "url": "https://www.bilietai.lt/renginiai/LA7C5KN3UC/exclusive-lukiskes-prison-experience-story-you-can-taste",
+   "source": "Bilietai",
+   "category": "other"
+  },
+  {
+   "id": "cfecba4906",
+   "title": "Tapybos vakaras: Kalėdų portretas",
+   "start": "2026-12-19T10:00:00.000Z",
+   "end": "2026-12-19T13:00:00.000Z",
+   "venue": "Dvi taurės meno tapybos studija - dvaras",
+   "address": "S. Konarskio g. 35A, Vilnius",
+   "description": "Ieškote išskirtinės kalėdų dovanos? Norite papuošti namus tvaria dekoracija, kuri džiugins ne vienerius metus? O gal kaip tik norite pabėgti nuo viso prieššventinio šurmulio, atsipalaiduoti ir gerai praleisti laiką? Nesvarbu, koks jūsų tikslas, – mūsų studijoje tapyti gali kiekvi",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/ZPGGS5ZB7U/tapybos-vakaras-kaledu-portretas",
    "source": "Bilietai",
    "category": "other"
   },
@@ -1837,6 +1721,19 @@
    "category": "theatre"
   },
   {
+   "id": "93a9e1ccf5",
+   "title": "Дневная прогулка по Лукишкской тюрьме на русском языке",
+   "start": "2026-12-19T12:30:00.000Z",
+   "end": "2026-12-19T14:30:00.000Z",
+   "venue": "Lukiškių kalėjimas 2.0",
+   "address": "Lukiškių skg. 6, Vilnius",
+   "description": "Прогулка по Лукишской тюрьмеЕще никогда не было так просто сбежать в тюрьму... Исторический комплекс Лукишского тюремного замка, обнесенного высокой стеной, начинает новую жизнь и приглашает прогуляться по нему.Посещение этой тюрьмы может и не ответит на все вопросы, но кто бы не",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/RENONGPAGD/dnevnaa-progulka-po-lukiskskoj-turme-na-russkom-azyke",
+   "source": "Bilietai",
+   "category": "other"
+  },
+  {
    "id": "db79a7c8bd",
    "title": "Istorinis pasivaikščiojimas Lukiškėse (lietuvių kalba)",
    "start": "2026-12-19T12:30:00.000Z",
@@ -1848,6 +1745,31 @@
    "url": "https://www.bilietai.lt/renginiai/IEKHWH2WYA/istorinis-pasivaiksciojimas-lukiskese-lietuviu-kalba",
    "source": "Bilietai",
    "category": "kids"
+  },
+  {
+   "id": "4261fb79ad",
+   "title": "Istorinė-literatūrinė ekskursija žydų paveldo tema BEI MIR BIST DU SCHOEN",
+   "start": "2026-12-19T13:00:00.000Z",
+   "end": "2026-12-19T15:00:00.000Z",
+   "venue": "Vilniaus senamiestis",
+   "address": "Universiteto g. 3, Vilnius, Vilnius",
+   "description": "Ekskursijas veda, tarptautinį pripažinimą pelnęs didžiosiose scenose Gyvosios Istorijos spektaklių autorius. Jo “Šambalos Raiteliai” pripažinti UNESCO ir šiuo metu surenka didžiulius žiūrovų srautus ypač Azijos scenose,kur ypač vertinamas šis MANAS žanras. Marijus Tumas 1asis “Ma",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/2SJMKI2ITV/istorine-literaturine-ekskursija-zydu-paveldo-tema-bei-mir-bist-du-schoen",
+   "source": "Bilietai",
+   "category": "expo"
+  },
+  {
+   "id": "b88b07a79f",
+   "title": "Collaborative Jazz Septet - X-mas Special (papildomas koncertas)",
+   "start": "2026-12-19T14:00:00.000Z",
+   "venue": "Jazz Cellar 11",
+   "address": "Aušros Vartų gatvė 11, LT-01304 Vilnius, Lietuva, Vilnius, VL",
+   "description": "Mindaugas Vadoklis – trumpet Karolis Šarkus – alto sax Donatas Petreikis – tenor sax Jievaras Jasinskis – trombone Dmitrij Golovanov – piano Mariusz Praśniewski – double bass (Poland) Augustas Baronas – drums (post bop, bebop) https://youtu.be/8byImP-atnM https://youtu.be/fqc8dwP",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy80NGVkZDU5M2E2ZGNkNDdmNTBjY2YzNWJiNWNmNjIwMTI0MGEwNzViZDU2OGJhODdmYWE2YWFhNjI4MDI3ZjhiLXJpbWctdzEyMDAtaDY3NS1kY2U4ZThlOC1nbWlyP3Y9MTc5NTY1OTAzNA.avif",
+   "url": "https://allevents.in/vilnius/collaborative-jazz-septet-x-mas-special-papildomas-koncertas/200031139645035",
+   "source": "AllEvents",
+   "category": "concert"
   },
   {
    "id": "186c064bea",
@@ -2004,6 +1926,19 @@
    "category": "expo"
   },
   {
+   "id": "3fe5ad4fbb",
+   "title": "LOW AIR 15 | PREMJERA! Šokio spektaklis SESĖS",
+   "start": "2026-12-19T17:00:00.000Z",
+   "end": "2026-12-19T18:00:00.000Z",
+   "venue": "MENŲ SPAUSTUVĖ",
+   "address": "Šiltadaržio g. 6, Vilnius",
+   "description": "Vilniaus miesto šokio teatras „Low Air“ mini 15 metų kūrybinės veiklos jubiliejų ir kviečia į jaunosios kartos choreografės, „Low Air“ alumnės Vaivos Paukštės šiuolaikinio šokio spektaklį jaunimui „Sesės“, kuriame šoka trylika „Low Air“ šokio mokyklos mokinių. SESĖS„Sesės“ – tai ",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/P7ZJ6VXMQX/low-air-15-premjera-sokio-spektaklis-seses",
+   "source": "Bilietai",
+   "category": "film"
+  },
+  {
    "id": "8b82f494c5",
    "title": "PREMJERA! GERI KAIMYNAI | Vilnius",
    "start": "2026-12-19T17:00:00.000Z",
@@ -2015,6 +1950,19 @@
    "url": "https://www.bilietai.lt/renginiai/MRLK5HQV5B/premjera-geri-kaimynai-vilnius",
    "source": "Bilietai",
    "category": "film"
+  },
+  {
+   "id": "da0a1dcd14",
+   "title": "Martin Bellemare. LAISVĖ, rež. Dainius GAVENONIS",
+   "start": "2026-12-19T17:30:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "venue": "Lietuvos nacionalinis dramos teatras",
+   "address": "Gedimino pr. 4, Vilnius",
+   "description": "Pjesę iš prancūzų kalbos vertė Akvilė Melkūnaitė.Titrus į anglų kalbą vertė Arnoldas Stramskas. Režisierius – Dainius GavenonisScenografas – Dainius LiškevičiusKompozitorius – Dominykas DigimasVideo menininkė – Aurelija MaknytėKostiumų dailininkė – Gerūta NavickaitėŠviesų dailini",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/F3XQFHJGWU/martin-bellemare-laisve-rez-dainius-gavenonis",
+   "source": "Bilietai",
+   "category": "theatre"
   },
   {
    "id": "2a90ddd81e",
@@ -2053,6 +2001,18 @@
    "category": "film"
   },
   {
+   "id": "3cff37e988",
+   "title": "Peronas | Bureneica",
+   "start": "2026-12-19T20:00:00.000Z",
+   "venue": "Geležinkelio g. 6, 02100 Vilnius, Lithuania",
+   "address": "Geležinkelio gatvė 6, LT-02100 Vilnius, Lietuva, Vilnius, VL",
+   "description": "Kai kurie vardai prie Perono pulto jau tapo gerai pažįstami. Ir ne be priežasties - Bureneica sugrįžta dar vienam vakarui. 🪩 Jis čia jau grojo ne kartą, todėl puikiai žino, kokią atmosferą norisi kurti. O mes žinom, kad jo setuose netrūksta nei netikėtų muzikinių posūkių, nei en",
+   "image": "https://cdn-az.allevents.in/events8/banners/2b5779988bc499fb3a6644fffb96d0e7cab00bdb293171f261841f85c7471393-rimg-w1080-h1350-dc080808-gmir?v=1797136618",
+   "url": "https://allevents.in/vilnius/peronas-bureneica/200031281174258",
+   "source": "AllEvents",
+   "category": "expo"
+  },
+  {
    "id": "dd5cd6b56c",
    "title": "''ADMITA'' Lietuvos plaukimo čempionatas | 3 diena",
    "start": "2026-12-20T07:00:00.000Z",
@@ -2079,6 +2039,32 @@
    "category": "kids"
   },
   {
+   "id": "8c4031ec1a",
+   "title": "Vaikams - šventinė premjera ''Dinozauro Kalėdos''",
+   "start": "2026-12-20T10:00:00.000Z",
+   "end": "2026-12-20T10:50:00.000Z",
+   "venue": "Teatro krantas",
+   "address": "Žvejų g. 2, Vilnius",
+   "description": "Jau dabar įsigykite bilietus į linksmą ir stebuklų kupiną muzikinį spektaklį vaikams ir ne vaikams. „Dinozauro Kalėdos“ palies šventinę Vilniaus miesto atmosferą, pažadins vaizduotę ir taps tikra kalėdine sensacija – ar gali būti, kad šias Kalėdas dinozauras taps… Kalėdų seneliu?",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/2CBZUZYFUG/vaikams-sventine-premjera-dinozauro-kaledos",
+   "source": "Bilietai",
+   "category": "kids"
+  },
+  {
+   "id": "2763c4729c",
+   "title": "Joël POMMERAT ''RAUDONKEPURĖ'', rež. Paulius TAMOLĖ",
+   "start": "2026-12-20T10:00:00.000Z",
+   "end": "2026-12-20T10:50:00.000Z",
+   "venue": "Lietuvos nacionalinis dramos teatras",
+   "address": "Gedimino pr. 4, Vilnius",
+   "description": "Iš prancūzų kalbos išvertė Akvilė MELKŪNAITĖRežisierius – Paulius TAMOLĖDailininkė – Lauryna LIEPAITĖKompozitorius – Vytautas LEISTRUMASVaizdo projekcijų autorius – Aivaras LIGEIKARežisieriaus asistentas — Deivydas VALENTAVaidina: Diana ANEVIČIŪTĖ, Eivinas DZIENA, Džiugas GRINYS,",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/4VQZDYA3YM/joel-pommerat-raudonkepure-rez-paulius-tamole",
+   "source": "Bilietai",
+   "category": "theatre"
+  },
+  {
    "id": "e9b73a8197",
    "title": "CHRISO RUEBENSO IR MINDAUGO STUMBRO GITARŲ DUETAS STRUNG OUT ''STYGŲ DIALOGAI''",
    "start": "2026-12-20T11:00:00.000Z",
@@ -2090,6 +2076,19 @@
    "url": "https://www.bilietai.lt/renginiai/EBQS7UFVGR/chriso-ruebenso-ir-mindaugo-stumbro-gitaru-duetas-strung-out-stygu-dialogai",
    "source": "Bilietai",
    "category": "concert"
+  },
+  {
+   "id": "74da648d30",
+   "title": "VMT spektaklis vaikams | MAMA KATINAS",
+   "start": "2026-12-20T11:00:00.000Z",
+   "end": "2026-12-20T12:40:00.000Z",
+   "venue": "Valstybinis Vilniaus mažasis teatras",
+   "address": "Gedimino pr. 22, Vilnius",
+   "description": "Dviejų dalių spektaklis vaikams nuo 5 iki 99 m. Režisieriaus Evaldo Jaro pagal čiliečio rašytojo Luiso Sepúlvedos knygą „Apie žuvėdrą ir katiną, kuris išmokė ją skraidyti“ sukurtas spektaklis „Mama katinas“ jau nuo pat premjeros 2011-aisiais susilaukia didžiausio susidomėjimo, ki",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/JPY6XGZVRF/vmt-spektaklis-vaikams-mama-katinas",
+   "source": "Bilietai",
+   "category": "kids"
   },
   {
    "id": "31b2ab1e1b",
@@ -2194,6 +2193,19 @@
    "price": "0 €",
    "source": "Vilnius Events",
    "category": "theatre"
+  },
+  {
+   "id": "85d62c87bf",
+   "title": "Dainų klube – VDA kamerinis choras ir choras ORTUS, vadovė Julija Kostiukevičiūtė",
+   "start": "2026-12-21T16:00:00.000Z",
+   "end": "2026-12-21T17:00:00.000Z",
+   "venue": "Vilniaus apskrities Adomo Mickevičiaus viešoji biblioteka",
+   "address": "Trakų g. 10,Vilnius, Lithuania, Vilnius, VL",
+   "description": "Gruodžio 21 d. 18 val. Dainų klube svečiuosis du Vilniaus chorai – ORTUS ir Vilniaus dailės akademijos kamerinis choras, vadovaujami chorvedės, pedagogės, kompozitorės Julijos Kostiukevičiūtės. Dainų klubo nariai ir pirmą kartą čia užsukę smalsuoliai turės galimybę patirti atvirą",
+   "image": "https://cdn-az.allevents.in/events2/banners/76d15897568a62cc58624194fea2457e367bc6e3fbd453c08ebcdc5db941ee3c-rimg-w1200-h628-dc481818-gmir?v=1797261560",
+   "url": "https://allevents.in/vilnius/dain%C5%B3-klube-vda-kamerinis-choras-ir-choras-ortus-vadov%C4%97-julija-kostiukevi%C4%8Di%C5%ABt%C4%97/200031291721520",
+   "source": "AllEvents",
+   "category": "concert"
   },
   {
    "id": "6ccaa0b92f",
@@ -2505,6 +2517,19 @@
    "category": "kids"
   },
   {
+   "id": "d4ffee18f6",
+   "title": "Koncertas ''BALADĖ KALĖDOMS''",
+   "start": "2026-12-27T11:00:00.000Z",
+   "end": "2026-12-27T12:00:00.000Z",
+   "venue": "Trakų Vokės dvaro sodyba",
+   "address": "Žalioji a. 2A, Vilnius",
+   "description": "“BALADĖ KALĖDOMS”Michael Bublé • Dean MartinVytenis DanieliusVokalas, akordeonas, saksofonas, fortepijonasGruodžio 27 d. kviečiame į šventinį Vytenio Danieliaus koncertą Trakų Vokės dvare. Tai puiki proga pratęsti Kalėdų laikotarpį ir pasimėgauti gyvai atliekama muzika ypatingoje",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/7BA2GVNMNP/koncertas-balade-kaledoms",
+   "source": "Bilietai",
+   "category": "concert"
+  },
+  {
    "id": "93049b7d48",
    "title": "\"Sana All\" Filipino Christmas Party 2026",
    "start": "2026-12-27T12:00:00.000Z",
@@ -2554,17 +2579,17 @@
    "category": "other"
   },
   {
-   "id": "223f073dea",
-   "title": "KALĖDOS VALDOVŲ RŪMUOSE 2026",
-   "start": "2026-12-27T17:00:00.000Z",
-   "end": "2026-12-31T00:00:00+02:00",
-   "venue": "Katedros a. 4, LT-01143",
-   "address": "Katedros aikštė 4, LT-01143 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Valdovų rūmų muziejus gruodžio 27–31 dienomis kviečia į šventinį koncertų ciklą. Tokie puošnūs, įdomiausius muzikos atlikėjus pristatantys koncertai yra tapę Valdovų rūmų muziejaus tradicija. ⭐ Po Šv. Kalėdų Valdovų rūmuose skambės gražiausia klasikinė muzika ir jos improvizacijo",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy83NDllN2U5OTg5MjZhNzhkMzk4ZTc3YTNmNGUzNThlMDI5YzhmZDkyMDJjZTk0Zjc0MTk5MDM2MTMwOGU0ZDJlLXJpbWctdzEyMDAtaDY3NS1kYzA4MjgyOC1nbWlyP3Y9MTc5NDkxMDE3MA.avif",
-   "url": "https://allevents.in/vilnius/kal%C4%96dos-valdov%C5%B2-r%C5%AAmuose-2026/200031064538931",
-   "source": "AllEvents",
-   "category": "theatre"
+   "id": "cd0968acdb",
+   "title": "Galèra BALSU | Šv. Kotrynos bažnyčia",
+   "start": "2026-12-27T16:00:00.000Z",
+   "end": "2026-12-27T17:30:00.000Z",
+   "venue": "Šv. Kotrynos bažnyčia",
+   "address": "Vilniaus g. 30, Vilnius",
+   "description": "Galèra BALSU | Šv. Kotrynos bažnyčiaKalėdų ramumui jau įsikūnijus, o Naujųjų šurmuliui dar neprasidėjus, šventiškąjį sekmadienį Galèra kviečia praleisti kartu vienoje gražiausių sostinės koncertinių vietų.Gruodžio 27 d. Šv. Kotrynos bažnyčioje: Galèra, grupės draugai – svečiai, s",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/KGI3CFYALZ/galera-balsu-sv-kotrynos-baznycia",
+   "source": "Bilietai",
+   "category": "concert"
   },
   {
    "id": "2ff59841cb",
@@ -2667,6 +2692,19 @@
    "category": "other"
   },
   {
+   "id": "1a259b0990",
+   "title": "Mums porą šampano pristato: Naujametinis Žiburys",
+   "start": "2026-12-31T00:00:00+02:00",
+   "end": "2027-01-01T00:00:00+02:00",
+   "venue": "Halės turgavietė",
+   "address": "Pylimo g. 58, 01307 Vilnius, Lithuania, Vilnius, VL",
+   "description": "Mieli vienintelės teisingos šokių muzikos gerbėjai, Išlydėję baltus arklius, skubame pasitikti raustančias ožkas – ateinantys 2027-ieji žada daug permainų, o, kaip žinia, „kaip pasitiksi Tu Naujus, tokie jie ir bus visus metus“. Pasitikime juos teisingai",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MjdlNWU4ODM2OWZiNmI1YTBlNTU1OThlY2IzYTVlM2MzM2FjYWFlYWNmOTZmYjU1Y2I3ZjM1OGJhZDk1YmU0LXJpbWctdzk2MC1oNTAzLWRjYjhiOGI4LWdtaXI_dj0xNzk3MTYwNDQ3.avif",
+   "url": "https://allevents.in/vilnius/mums-por%C4%85-%C5%A1ampano-pristato-naujametinis-%C5%BDiburys/200031282473908",
+   "source": "AllEvents",
+   "category": "concert"
+  },
+  {
    "id": "b45920cf9f",
    "title": "Klasikinis baletas „Spragtukas“ | Vilnius",
    "start": "2026-12-31T00:00:00+02:00",
@@ -2739,18 +2777,6 @@
    "description": "Šią žiemą Lietuvą užlies muzika, kuri kvepia Italijos vakarais, meile, kino filmais ir gyvenimo džiaugsmu. „ROMANTIC SAX“ sugrįžta su programa, po kurios norėsis užsisakyti bilietą į Romą, įsimylėti arba bent jau garsiai dainuoti „Felicità“ automobilyje pakeliui namo! Scenoje – v",
    "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy84ODczM2JiYmI3ZjU1Y2I4ODI3ZTQ4YzEzZjZjOGU4MmYzNjVlZTQ3ZTkyNGU3ZjZjN2U2ZjRiZjIyMmUzM2M0LXJpbWctdzk2MC1oNTQwLWRjMDgwODA4LWdtaXI_dj0xNzk1Mzc0MzI1.avif",
    "url": "https://allevents.in/vilnius/naujametinis-koncertas-%E2%80%9Eromantic-sax/200031100802625",
-   "source": "AllEvents",
-   "category": "concert"
-  },
-  {
-   "id": "5a2960b5a4",
-   "title": "12.31 Naujųjų metų puota Dirigentuose x Beti LIVE",
-   "start": "2026-12-31T16:00:00.000Z",
-   "venue": "Dirigentai",
-   "address": "Vilniaus gatvė 22, LT-01402 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Garbieji dvariškiai, metas iš spintų traukti puošniausius apdarus ir ruoštis paskutinei šių metų puotai! Gruodžio 31-ąją dvaro duris atversime šventinei vakarienei, prie kurios netrūks nei malonių pokalbių, nei pakeltų taurių, nei progų pasisukti šokių aikštelėje. O ypatingą vaka",
-   "image": "https://cdn-az.allevents.in/events6/banners/8538c8205c82f4db7edef5da0e2c3784a8b6468d990f130b4cee65d0d682682b-rimg-w1200-h675-dc9898c8-gmir?v=1796438419",
-   "url": "https://allevents.in/vilnius/1231-nauj%C5%B3j%C5%B3-met%C5%B3-puota-dirigentuose-x-beti-live/200031214083219",
    "source": "AllEvents",
    "category": "concert"
   },
@@ -2867,31 +2893,6 @@
    "category": "expo"
   },
   {
-   "id": "d83d493bab",
-   "title": "ROTONDA. Naujieji metai",
-   "start": "2026-12-31T18:30:00.000Z",
-   "venue": "Barboros Radvilaitės g. 6A, Vilnius, Lithuania",
-   "address": "Barboros Radvilaitės gatvė 6a, LT-01124 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Naujametinė vakarienė parke ✨ Pasitikite Naujuosius metus ypatingoje atmosferoje – šventinė vakarienė Sereikiškių parke visai šalia Vilniaus Katedros ir miesto eglės! Laikas: 20:30–01:00 Minimali išleidžiama suma suaugusiems 80€/asm. Vaikams (nuo 10m.) 40€/asm. Meniu: Šventinis à",
-   "image": "https://cdn-az.allevents.in/events1/banners/b2085f2981125030e6dd2dd33d748823464a3b32e48e5b8e9f30d9dcadca26ab-rimg-w1200-h675-dc281808-gmir?v=1796690291",
-   "url": "https://allevents.in/vilnius/rotonda-naujieji-metai/200031240991011",
-   "source": "AllEvents",
-   "category": "kids"
-  },
-  {
-   "id": "72e3782721",
-   "title": "Vilnius New Year’s Weekender",
-   "start": "2026-12-31T19:00:00.000Z",
-   "end": "2027-01-03T05:00:00.000Z",
-   "venue": "Bachata Fever Vilnius",
-   "address": "Rinktinės g. 5,Vilnius, Lithuania, Vilnius, VL",
-   "description": "Celebrate the New Year in Vilnius, Lithuania, and stay for an unforgettable weekend at the Winter Edition of Vilnius Bachata Fest - the New Year Weekender! 🥂🎆 Enjoy the perfect blend of international dancers, our passionate local Bachata Fever teachers from Vilnius and Riga and",
-   "image": "https://cdn-az.allevents.in/events2/banners/4756e7fcaba1d6265c076364d22918284ddce81ffa1569e2daea0d4c82f52e91-rimg-w1200-h1697-dc080808-gmir?v=1789794758",
-   "url": "https://allevents.in/vilnius/vilnius-new-years-weekender/200029523030631",
-   "source": "AllEvents",
-   "category": "theatre"
-  },
-  {
    "id": "16752d0c3c",
    "title": "HAZE PUB 10 YEARS & new year rave",
    "start": "2026-12-31T20:00:00.000Z",
@@ -3003,17 +3004,17 @@
    "category": "night"
   },
   {
-   "id": "568105e67a",
-   "title": "Mums porą šampano pristato: Naujametinis Žiburys",
-   "start": "2026-12-31T21:00:00.000Z",
+   "id": "39281e326c",
+   "title": "ELASTICA NYE 2027",
+   "start": "2026-12-31T21:59:00.000Z",
    "end": "2027-01-01T00:00:00+02:00",
-   "venue": "Halės turgavietė",
-   "address": "Pylimo g. 58, 01307 Vilnius, Lithuania, Vilnius, VL",
-   "description": "Mieli vienintelės teisingos šokių muzikos gerbėjai, Išlydėję baltus arklius, skubame pasitikti raustančias ožkas – ateinantys 2027-ieji žada daug permainų, o, kaip žinia, „kaip pasitiksi Tu Naujus, tokie jie ir bus visus metus“. Pasitikime juos teisingai",
-   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MjdlNWU4ODM2OWZiNmI1YTBlNTU1OThlY2IzYTVlM2MzM2FjYWFlYWNmOTZmYjU1Y2I3ZjM1OGJhZDk1YmU0LXJpbWctdzk2MC1oNTAzLWRjYjhiOGI4LWdtaXI_dj0xNzk3MTYwNDQ3.avif",
-   "url": "https://allevents.in/vilnius/mums-por%C4%85-%C5%A1ampano-pristato-naujametinis-%C5%BDiburys/200031282473908",
+   "venue": "Elastica",
+   "address": "Geležinkelio 6,Vilnius, Lithuania, Vilnius, VL",
+   "description": "Be šventinės programos. Be šventinio repertuaro. Be šventinio aprangos kodo. Be šventinių pažadų nuo rytojaus gyventi kitaip. Su kruopščiai atrinktomis selekcijomis – techno ir aplink – ir aštuonetu Vilniaus pogrindžio atstovų, šiai nakčiai pasidalinusių į keturias B2B poras. Nau",
+   "image": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy83ZmNiOGM4YTdiMmFlNTk4N2I1MjBiODdhMmQ4OTM3NGJmMDJmYjAxYTAyZGUzMWZiNzgwNGUzNDFiNWU3MzZkLXJpbWctdzEyMDAtaDYyOC1kYzE4MTgxOC1nbWlyP3Y9MTc5NjI5NjQ4OQ.avif",
+   "url": "https://allevents.in/vilnius/elastica-nye-2027/200031199178650",
    "source": "AllEvents",
-   "category": "concert"
+   "category": "night"
   },
   {
    "id": "aa4dbb2c7e",
@@ -3172,6 +3173,19 @@
    "category": "theatre"
   },
   {
+   "id": "40e79301d5",
+   "title": "My First Bad Decision",
+   "start": "2027-01-09T20:00:00.000Z",
+   "end": "2027-01-10T05:00:00.000Z",
+   "venue": "Švitrigailos g. 7, 03110 Vilnius, Lithuania",
+   "address": "Švitrigailos gatvė 7, LT-03110 Vilnius, Lietuva, Vilnius, VL",
+   "description": "Devynios dienos naujais metais. Visai neblogas rezultatas, jeigu iki šiol dar nespėjai priimti nė vieno abejotino sprendimo. Bet kam taip save varginti? Gal jau laikas parašyti tam, kuriam žadėjai neberašyti, apsivilkti ką nors nepraktiško žiemos orams ir išsiruošti į miestą su l",
+   "image": "https://cdn-az.allevents.in/events3/banners/6bc2626043212912a4ec7394ec86eb9df2a74078dcd1c0183b4bb7bce1807ce2-rimg-w1200-h457-dcf8d818-gmir?v=1797363697",
+   "url": "https://allevents.in/vilnius/my-first-bad-decision/200031299894437",
+   "source": "AllEvents",
+   "category": "other"
+  },
+  {
    "id": "015b395aa7",
    "title": "Candlelight: Queen vs. ABBA",
    "start": "2027-01-10T00:00:00+02:00",
@@ -3185,15 +3199,15 @@
    "category": "concert"
   },
   {
-   "id": "62a861dd00",
+   "id": "71e942f7e5",
    "title": "BAROKO PAUKŠTĖ | No Shoes teatras / Lietuvos nacionalinė filharmonija (Lietuva)",
-   "start": "2027-01-10T08:00:00.000Z",
-   "end": "2027-01-10T08:35:00.000Z",
+   "start": "2027-01-10T10:00:00.000Z",
+   "end": "2027-01-10T10:35:00.000Z",
    "venue": "MENŲ SPAUSTUVĖ",
    "address": "Šiltadaržio g. 6, Vilnius",
    "description": "BAROKO PAUKŠTĖ | No Shoes teatras / Lietuvos nacionalinė filharmonija (Lietuva)Sausio 10 d. | 10 val. ir 12 val.Juodoji salė BAROKO PAUKŠTĖ – pirmoji Lietuvoje opera, sukurta specialiai kūdikiams ir vaikams iki trejų metų. Baroko muzika čia susitinka su judesiu, vaidyba ir jutimi",
    "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/2HYUX54XO6/baroko-paukste-no-shoes-teatras-lietuvos-nacionaline-filharmonija-lietuva",
+   "url": "https://www.bilietai.lt/renginiai/Q5CP6YOTTV/baroko-paukste-no-shoes-teatras-lietuvos-nacionaline-filharmonija-lietuva",
    "source": "Bilietai",
    "category": "theatre"
   },
@@ -3211,32 +3225,6 @@
    "category": "theatre"
   },
   {
-   "id": "191d211036",
-   "title": "Oleg Surajev Metų Stand Up",
-   "start": "2027-01-10T17:00:00.000Z",
-   "end": "2027-01-12T19:00:00.000Z",
-   "venue": "Konstitucijos pr. 12, Vilnius, Lithuania",
-   "address": "Konstitucijos prospektas 12, LT-09308 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Olego Šurajevo geriausia metų programa. Labiausiai patyręs komikas Lietuvoje. Programos trukmė – 55 minutės ir 2-jų apšildančių komikų pasirodymai. Išsirinkit datą ir susitinkam! 2026 m. gruodis - Gruodžio 11 d. – 20:00 - Gruodžio 12 d. – 20:00 - Gruodžio 18 d. – 20:00 - Gruodžio",
-   "image": "https://cdn-az.allevents.in/events9/banners/5e82e5feb43205f899266e6e7dd0633df02d117b7fa589d99d2a24c55c7a6089-rimg-w960-h540-dc280848-gmir?v=1797160298",
-   "url": "https://allevents.in/vilnius/oleg-surajev-met%C5%B3-stand-up/200031282387339",
-   "source": "AllEvents",
-   "category": "theatre"
-  },
-  {
-   "id": "15ad17baf1",
-   "title": "KUR DINGO NOSIS? | Theater De Spiegel (Belgija)",
-   "start": "2027-01-11T08:00:00.000Z",
-   "end": "2027-01-12T08:00:00.000Z",
-   "venue": "Šiltadaržio g. 6, LT 01124 Vilnius, Lithuania",
-   "address": "Šiltadaržio gatvė 6, LT-01124 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Du dainininkai-instrumentalistai ir gitaristas, kuriantys vaizdo projekcijas, žaidžia gerai žinomų operų arijų motyvais. Leisdamiesi į pojūčių pažinimo kelionę, jie kartu ieško atsakymo į Nosį kamuojančią mįslę – kas jai nutiko? Burna, Ausis ir Akis leidžiasi į paslaptingą paiešk",
-   "image": "https://cdn-az.allevents.in/events2/banners/2190afd6da88734a0e5b7e8740288bb8196a0b51d7676ad14a4f0b15e98841e5-rimg-w960-h503-dca8d8f8-gmir?v=1797160445",
-   "url": "https://allevents.in/vilnius/kur-dingo-nosis-theater-de-spiegel-belgija/200031282471405",
-   "source": "AllEvents",
-   "category": "theatre"
-  },
-  {
    "id": "a6f9e5e9e5",
    "title": "ALTER | Nyash Company (Belgija)",
    "start": "2027-01-11T08:00:00.000Z",
@@ -3248,6 +3236,19 @@
    "url": "https://www.bilietai.lt/renginiai/NRLMOIXSK7/alter-nyash-company-belgija",
    "source": "Bilietai",
    "category": "expo"
+  },
+  {
+   "id": "950d18a2f3",
+   "title": "KUR DINGO NOSIS? | Theater De Spiegel (Belgija)",
+   "start": "2027-01-11T16:00:00.000Z",
+   "end": "2027-01-11T16:45:00.000Z",
+   "venue": "MENŲ SPAUSTUVĖ",
+   "address": "Šiltadaržio g. 6, Vilnius",
+   "description": "KUR DINGO NOSIS? | Theater De Spiegel (Belgija)Sausio 11 d. | 10 val. ir 18 val.Sausio 12 d. | 10 val. ir 12 val.Kišeninė salėDu dainininkai-instrumentalistai ir gitaristas, kuriantys vaizdo projekcijas, žaidžia gerai žinomų operų arijų motyvais. Leisdamiesi į pojūčių pažinimo ke",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/TAE2DT4274/kur-dingo-nosis-theater-de-spiegel-belgija",
+   "source": "Bilietai",
+   "category": "theatre"
   },
   {
    "id": "0ddcb62316",
@@ -3263,15 +3264,15 @@
    "category": "theatre"
   },
   {
-   "id": "1cedb71f6a",
+   "id": "10ac6db146",
    "title": "ALTER | Nyash Company (Belgija)",
-   "start": "2027-01-12T10:30:00.000Z",
-   "end": "2027-01-12T11:10:00.000Z",
+   "start": "2027-01-12T08:00:00.000Z",
+   "end": "2027-01-12T08:40:00.000Z",
    "venue": "MENŲ SPAUSTUVĖ",
    "address": "Šiltadaržio g. 6, Vilnius",
    "description": "ALTER | Nyash Company (Belgija) Sausio 11 d. | 10 val. ir 18 val.Sausio 12 d. | 10 val. ir 12:30 val. Juodoji salėALTER – tai garsinis ir juslinis dialogas, kuriamas šokėjos ir būgnų neturinčio būgnininko. Kartu jie tyrinėja įvairias molio būsenas, taip užmegzdami autentišką ryšį",
    "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/I2N6C6T735/alter-nyash-company-belgija",
+   "url": "https://www.bilietai.lt/renginiai/XMWLDJ7VY4/alter-nyash-company-belgija",
    "source": "Bilietai",
    "category": "expo"
   },
@@ -3315,19 +3316,6 @@
    "category": "theatre"
   },
   {
-   "id": "474c7a49b8",
-   "title": "LOOP | La Puntual (Katalonija)",
-   "start": "2027-01-14T08:00:00.000Z",
-   "end": "2027-01-14T08:50:00.000Z",
-   "venue": "MENŲ SPAUSTUVĖ",
-   "address": "Šiltadaržio g. 6, Vilnius",
-   "description": "LOOP | La Puntual (Katalonija) Sausio 13 d. | 10 val. ir 18 val.Sausio 14 d. | 10 val. ir 12 val.Kišeninė salėUž dviejų šviesmečių plyti planeta LOOP – gravitacijos neturintis pasaulis, iki šiol likęs nematomas žmonėms. Joje gyvena paslaptingos ir žaismingos būtybės, turinčios ne",
-   "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/L2UJKOKCZQ/loop-la-puntual-katalonija",
-   "source": "Bilietai",
-   "category": "expo"
-  },
-  {
    "id": "92e0acad52",
    "title": "PAMATUOTAI | Accompany ME (Lietuva, Prancūzija)",
    "start": "2027-01-14T09:00:00.000Z",
@@ -3337,6 +3325,19 @@
    "description": "PAMATUOTAI | Accompany ME (Lietuva, Prancūzija)Sausio 14 d. | 11 val.Juodoji salėPAMATUOTAI atskleidžia dviejų žmonių santykių stiprybes ir pažeidžiamumą. Pasitelkdamos cyro rato kalbą, dvi menininkės kviečia publiką į savo intymią erdvę. Jos dalinasi žvilgsniais į savo kasdienyb",
    "image": "https://www.bilietai.lt/#/schema/image/1",
    "url": "https://www.bilietai.lt/renginiai/BD5JEG5DYT/pamatuotai-accompany-me-lietuva-prancuzija",
+   "source": "Bilietai",
+   "category": "expo"
+  },
+  {
+   "id": "a2c3c193ae",
+   "title": "LOOP | La Puntual (Katalonija)",
+   "start": "2027-01-14T10:00:00.000Z",
+   "end": "2027-01-14T10:50:00.000Z",
+   "venue": "MENŲ SPAUSTUVĖ",
+   "address": "Šiltadaržio g. 6, Vilnius",
+   "description": "LOOP | La Puntual (Katalonija) Sausio 13 d. | 10 val. ir 18 val.Sausio 14 d. | 10 val. ir 12 val.Kišeninė salėUž dviejų šviesmečių plyti planeta LOOP – gravitacijos neturintis pasaulis, iki šiol likęs nematomas žmonėms. Joje gyvena paslaptingos ir žaismingos būtybės, turinčios ne",
+   "image": "https://www.bilietai.lt/#/schema/image/1",
+   "url": "https://www.bilietai.lt/renginiai/XY44UNGAHL/loop-la-puntual-katalonija",
    "source": "Bilietai",
    "category": "expo"
   },
@@ -3405,15 +3406,15 @@
    "category": "concert"
   },
   {
-   "id": "1ed6bcc987",
+   "id": "98daa874fe",
    "title": "TAI, KAS PRARASTA | Kompani Giraff (Švedija)",
-   "start": "2027-01-16T10:00:00.000Z",
-   "end": "2027-01-16T11:05:00.000Z",
+   "start": "2027-01-16T14:00:00.000Z",
+   "end": "2027-01-16T15:05:00.000Z",
    "venue": "MENŲ SPAUSTUVĖ",
    "address": "Šiltadaržio g. 6, Vilnius",
    "description": "TAI, KAS PRARASTA | Kompani Giraff (Švedija)Sausio 16 d. | 12 val. ir 16 val.Juodoji salėPasitelkdami cirką, šiuolaikinę magiją ir daiktų judesio meną, švedų trupė „Kompani Giraff“ tyrinėja prarastų dalykų pasaulį, kupiną netikėtų istorijų, prisiminimų ir paslapčių. Keturi cirko ",
    "image": "https://www.bilietai.lt/#/schema/image/1",
-   "url": "https://www.bilietai.lt/renginiai/IP7EUVBWPZ/tai-kas-prarasta-kompani-giraff-svedija",
+   "url": "https://www.bilietai.lt/renginiai/62I7QSNXXL/tai-kas-prarasta-kompani-giraff-svedija",
    "source": "Bilietai",
    "category": "expo"
   },
@@ -3647,18 +3648,6 @@
    "url": "https://www.bilietai.lt/renginiai/RMPQ5ISZR5/lkl-vilniaus-rytas-siauliu-siauliai",
    "source": "Bilietai",
    "category": "sport"
-  },
-  {
-   "id": "aa517cb598",
-   "title": "REELS'Ų KARTA | Stand Up Pasirodymas | VILNIUS",
-   "start": "2027-02-24T18:00:00.000Z",
-   "venue": "A. Goštauto g. 25, K2 Comedy Club",
-   "address": "J. Jasinskio gatvė 16, LT-03163 Vilnius, Lietuva, Vilnius, VL",
-   "description": "Bilietai: https://www.reelsukarta.com REELS’Ų KARTA leidžiasi į turą! Mes – Goda Ančiukaitytė ir Kristupas Šileika, ir pristatom jau antrąjį savo stand-up komedijos turą „REELS’Ų KARTA“. Abu per daug laiko praleidžiam internete, abu turim ką papasakot ir, svarbiausia, abu mokam p",
-   "image": "https://cdn-az.allevents.in/events4/banners/c235f4dab40bbac6005ae0a4f7fa684f9af38810d27b60fad1bf96536865c7d0-rimg-w1200-h628-dc080818-gmir?v=1797363730",
-   "url": "https://allevents.in/vilnius/reels%C5%B2-karta-stand-up-pasirodymas-vilnius/200031299895811",
-   "source": "AllEvents",
-   "category": "theatre"
   },
   {
    "id": "3601a16bc1",
